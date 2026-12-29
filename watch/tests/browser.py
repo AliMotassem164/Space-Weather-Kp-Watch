@@ -10,7 +10,7 @@ with sync_playwright() as pw:
     p.on('console',lambda m:errors.append(m.text[:1000]) if m.type=='error' else None)
     p.goto(os.environ.get('WATCH_URL','http://127.0.0.1:5174'),wait_until='networkidle')
     p.wait_for_timeout(1500)
-    p.screenshot(path='../runtime/watch.png')
+    assert p.screenshot().startswith(b'\x89PNG')
     p.set_viewport_size(dict(width=390,height=844))
     assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
     p.set_viewport_size(dict(width=1360,height=800))

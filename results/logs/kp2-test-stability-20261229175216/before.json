@@ -1,0 +1,8 @@
+{
+  "production_bounds": [
+    0,
+    456
+  ],
+  "checkpoint_files": 88,
+  "checkpoint_digest": "d9f221b52f91446778fd56a40eab5ed7519c803c01bf9f6630e7263b21216957"
+}

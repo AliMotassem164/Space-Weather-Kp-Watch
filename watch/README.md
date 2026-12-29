@@ -1,6 +1,6 @@
 # Space Weather Kp Watch v2.0 | interactive laboratory
 
-[Inspection and architecture](../docs/immersive-architecture.md) · [Existing operations](../docs/operations.md)
+[Simulation audit and test results](SIMULATION_AUDIT.md) · [Inspection and architecture](../docs/immersive-architecture.md) · [Existing operations](../docs/operations.md)
 
 ## Start on the configured workstation
 
@@ -32,8 +32,29 @@ Rebuild after editing the frontend. For development, npm.cmd run dev starts Vite
 1. Drag Earth, use +/− to zoom and toggle the field lines. Settings has a low GPU option. Kp drives an illustration of magnetic compression, aurora, solar activity and wind. Directions, scale and timing are schematic. The simulation has no physical prediction capability.
 2. Choose Quiet conditions, then Generate observation. Inspect NiFi. Kp 2 ends on the quiet branch. Reset clears the in-memory session.
 3. Choose Active conditions and two readings, then Run simulation. Inspect Kafka and Spark. At 60 s intervals Kp 5 estimates 5 and 5.33 yield 5.165. Reset, try 5 readings at Kp 4, then generate one more to cross a five-minute boundary. Speed changes playback while interval changes event time.
-4. Try Severe storm, Invalid observation (injects 12), Duplicate observation (one identical pair) and Late arrival (each requested pair includes a 16-minute delay). Open Execution logs to trace a rejection. A late event may be published yet excluded from a window. One simulated record per batch uses the previous watermark. Window updates are grouped by Kp with exclusive ends. Session timestamps start at the current UTC five-minute boundary and advance synthetically. The demo cache lasts until reset. Kafka and logs retain the last 100 and 200 entries respectively.
+4. Try Severe storm, Invalid observation (injects 12), Duplicate observation (one identical pair) and Late arrival (each requested pair includes a 16-minute, one-second delay). Open Execution logs to trace a rejection. A late event may be published yet excluded from a window. One simulated record per batch uses the previous watermark. Window updates are grouped by Kp with exclusive ends. Session timestamps start at the current UTC five-minute boundary and advance synthetically. The extra second keeps the late timestamp off the regular observation grid. The demo cache lasts until the next full run or reset. Kafka and logs retain the last 100 and 200 entries respectively.
 5. Switch to Live. Simulation playback suspends. Compare the saved scenario with the latest NOAA observation. Return to Simulation to continue. Mode changes never send generated observations. Live indicators show independent samples. Movement marks newly displayed data, without establishing a common provenance across systems.
+
+## Simulation contract
+
+Run simulation starts a fresh experiment. Generate observation appends one event with the next timestamp to the experiment. Generate pair appends two events for the duplicate and late cases. Reset cancels playback and restores default controls, field lines and camera. Lower GPU load remains a viewer preference. The scene animates while ready. Pause freezes a run and its scene. A mode switch suspends the experiment until you return. Select a stage along the bottom to inspect local events.
+
+These are the project's simplified display bands. Live retains its own labels. The Kp ≥ 4 publication rule is independent of the text label. No solar wind speed, aurora brightness or other physical measurement is inferred from Kp.
+
+| Scenario | Kp | Expected result |
+|---|---|---|
+| Quiet conditions | 2 | Demo Quiet covers 0–3. Count and stop before Kafka |
+| Active conditions | 5 | Demo Minor Storm covers 4–5. Publish and aggregate |
+| Strong storm | 7 | Demo Moderate to Strong Storm covers 6–7 |
+| Severe storm | 9 | Demo Severe Storm covers 8–9. Estimates cap at 9 |
+| Invalid observation | 5 preview | Inject 12 in the test record. Reject before deduplication |
+| Duplicate observation | 5 | Accept once and drop the second normalized timestamp |
+| Late arrival | 5 | Publish both. Count the older event as too late |
+| Custom | 0–9 | Enter an integer or move the slider. Preset matches select their label automatically |
+
+The browser generates synthetic UTC observations with local estimates and runs a state machine. It validates the fields, normalizes time, deduplicates by UTC timestamp and filters quiet records. It projects the public fields, serializes and parses a local message, then groups by Kp and five-minute UTC interval. All three service stages are simulations with no producer or network path. Inspect Results for counts and means, or Execution logs for the latest 200 steps. Validated includes duplicates. Active is counted after filtering. Processed includes records later excluded by the watermark. Window groups count Kp and interval pairs. Completed windows count distinct populated intervals whose exclusive end is at or behind the watermark. Completing a run does not artificially advance event time.
+
+Try 10 active readings at 60 s for two open groups. Then choose five at 300 s for two closed windows and three open ones. The Simulation timeline is fixed to the main 5/5/10 minute layout. The separate Spark test covers overlapping windows.
 
 ## Existing services
 
@@ -59,6 +80,18 @@ $env:WATCH_URL='http://127.0.0.1:8765'
 python tests/browser.py
 $env:TEST_LIVE='1'
 python tests/browser.py
+```
+
+Additional audit commands from watch use the workstation Python with Playwright, Chromium and psutil. The isolated Spark check needs the installed image and Docker Desktop. It mounts code read-only and uses disposable state without networking.
+
+```powershell
+python tests/gui_audit.py
+python tests/performance.py
+python tests/stability.py
+python tests/observer_audit.py
+powershell -NoProfile -ExecutionPolicy Bypass -File tests/spark_audit.ps1
+python ../tests/verify_phase4.py
+python ../tests/test_end_to_end.py
 ```
 
 If a card says Unavailable, open System health from the top bar. Check port 8443, local credential access, port 9092 and Docker Desktop. Missing provenance can mean retention, indexing delay or an inactive source. Stopped Spark and quiet data can both produce no updates. Never clear a checkpoint to populate the GUI. If rendering is slow, enable hardware acceleration or lower GPU load. A browser refresh clears the simulation.

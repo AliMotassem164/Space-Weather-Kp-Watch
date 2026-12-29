@@ -51,6 +51,21 @@ export type Feed = {
     rejects: number;
   }>;
 };
+// Compare two successful snapshots. An initial sample or a reconnect is a baseline.
+export function useAdvance(value:number | undefined) {
+ const [last, remember] = useState<{value?:number; advanced:boolean}>({advanced:false});
+ useEffect(()=>{
+   remember(old=>({value, advanced:value!==undefined && old.value!==undefined && value>old.value}));
+ },[value]);
+ return value!==undefined && value===last.value && last.advanced;
+}
+
+export function ageAtSample(at:string, stamp:string) {
+ const seconds=Math.floor((Date.parse(at)-Date.parse(stamp))/1000);
+ if(!Number.isFinite(seconds))return "unknown age";
+ if(seconds<0)return "future timestamp";
+ return Math.floor(seconds/60)+" min "+seconds%60+" s old at sampling";
+}
 export const names = ["noaa", "nifi", "kafka", "spark"] as const;
 export function useFeed(live: boolean) {
   const [feed, set] = useState<Partial<Feed>>({});

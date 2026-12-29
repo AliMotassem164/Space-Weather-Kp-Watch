@@ -1,0 +1,42 @@
+[
+  {
+    "received": "12/29/2026 17:56:46.089 UTC",
+    "event": 1500124,
+    "url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+    "observed": {
+      "time_tag": "2026-12-29T17:51:00",
+      "kp_index": 3,
+      "estimated_kp": 2.67,
+      "kp": "3M"
+    },
+    "direct_at_same_event_time": [
+      {
+        "time_tag": "2026-12-29T17:51:00",
+        "kp_index": 3,
+        "estimated_kp": 3.0,
+        "kp": "3Z"
+      }
+    ],
+    "identical_rows": 352
+  },
+  {
+    "received": "12/29/2026 17:57:46.717 UTC",
+    "event": 1501919,
+    "url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+    "observed": {
+      "time_tag": "2026-12-29T17:53:00",
+      "kp_index": 3,
+      "estimated_kp": 2.67,
+      "kp": "3M"
+    },
+    "direct_at_same_event_time": [
+      {
+        "time_tag": "2026-12-29T17:53:00",
+        "kp_index": 3,
+        "estimated_kp": 2.67,
+        "kp": "3M"
+      }
+    ],
+    "identical_rows": 358
+  }
+]

@@ -18,9 +18,9 @@ import "./watch.css";
 import Space from "./Space";
 import { Controls } from "./Controls";
 import { Pipeline, SimulationDetail } from "./Pipeline";
-import { names, useFeed } from "./live";
+import { names, useFeed, useAdvance, ageAtSample } from "./live";
 const LiveDetail = lazy(() => import("./LiveDetail"));
-import { levels, empty, initial, start, toggle, tick } from "./engine";
+import { bands, levels, empty, initial, start, toggle, tick } from "./engine";
 
 const Windows = lazy(() => import("./WindowView"));
 function Shell() {
@@ -34,6 +34,9 @@ function Shell() {
     [home, center] = useState(0);
   const feed = useFeed(live),
     latest = feed.noaa?.data?.latest;
+  const newestOffset=feed.kafka?.data?.messages[0]?.offset;
+  const newKafka=useAdvance(live?newestOffset:undefined);
+  const newObservation=useAdvance(live&&latest?Date.parse(latest.time_tag):undefined);
   const states = names.map((n) => feed[n]?.status || "Connecting");
   const health = states.includes("Connecting")
     ? "Connecting"
@@ -54,6 +57,7 @@ function Shell() {
     update(empty());
     set(initial);
     scale(1);
+    lines(true);
     center((x) => x + 1);
   }
   useEffect(() => {
@@ -116,8 +120,8 @@ function Shell() {
       >
         <div className="sky">
           <Space
-            key={String(live)}
             {...{
+              live,
               kp: live ? (latest?.kp_index ?? 0) : c.kp,
               paused: live ? !latest : s.status === "Paused",
               speed: live ? 1 : c.speed,
@@ -135,12 +139,13 @@ function Shell() {
             {[Plus, Minus, Scan, Layers].map((I, i) => (
               <button
                 key={i}
+                aria-pressed={i === 3 ? fields : undefined}
                 title={
                   ["Zoom in", "Zoom out", "Reset view", "Magnetic field"][i]
                 }
                 onClick={() => {
-                  if (i === 0) scale(Math.min(1.65, zoom + 0.15));
-                  if (i === 1) scale(Math.max(0.55, zoom - 0.15));
+                  if (i === 0) scale(Math.min(1.6, Math.round(zoom * 100 + 15) / 100));
+                  if (i === 1) scale(Math.max(0.55, Math.round(zoom * 100 - 15) / 100));
                   if (i === 2) {
                     scale(1);
                     center(home + 1);
@@ -186,7 +191,8 @@ function Shell() {
               Estimated Kp　{latest?.estimated_kp ?? "—"}
             </p>
             <p>
-              {feed.noaa?.error || feed.noaa?.status} · HTTP{" "}
+              {feed.noaa?.at && latest && <>{ageAtSample(feed.noaa.at, latest.time_tag)}<br/></>}
+              Fetch · {feed.noaa?.error || feed.noaa?.status} · HTTP{" "}
               {feed.noaa?.data?.http ?? "—"}
             </p>
             <button className="square" onClick={() => show("NOAA API")}>
@@ -195,7 +201,7 @@ function Shell() {
             <p>Simulation comparison</p>
             <b>SIMULATED DATA · Kp {c.kp}</b>
             <p>
-              {levels[c.kp]} · {c.scenario}
+              {bands[c.kp]} · {c.scenario}
               {c.scenario === "Invalid observation" ? " (injects 12)" : ""}
             </p>
           </section>
@@ -208,13 +214,14 @@ function Shell() {
               ? [
                   ...states,
                   feed.spark?.data
-                    ? feed.spark.data.rows.length + " log rows"
+                    ? feed.spark.data.rows.length + (feed.spark.status==="Container up" ? " log rows" : " archived rows")
                     : "Unavailable",
                 ]
               : undefined
           }
           arrival={latest?.time_tag}
-          offset={feed.kafka?.data?.messages[0]?.offset}
+          newObservation={newObservation}
+          offset={newKafka ? newestOffset : undefined}
         />
       </main>
       {panel && (
@@ -247,7 +254,9 @@ function Shell() {
               </label>
               <p>
                 Solar wind, field compression and polar light are artistic
-                responses to Kp. Sizes, distances and speeds are illustrative.
+                responses to Kp. The four demo bands are project categories,
+                separate from Live activity labels. Sizes, distances and speeds
+                are illustrative.
               </p>
             </>
           )}
@@ -265,8 +274,9 @@ function Shell() {
               <Windows
                 samples={s.messages.map((m) => m.payload)}
                 {...s.spark}
+                parsedRecord={s.parsedRecord}
                 mark={s.spark.watermark}
-                event={s.messages[0]?.payload.time_tag}
+                event={s.parsedRecord?.time_tag}
               />
             </Suspense>
           )}

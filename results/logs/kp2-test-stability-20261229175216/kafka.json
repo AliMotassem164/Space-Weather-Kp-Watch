@@ -1,0 +1,60 @@
+{
+  "topic": "kp2-test-stability-20261229175216",
+  "partition": 0,
+  "bounds": [
+    0,
+    10
+  ],
+  "messages": [
+    {
+      "offset": 0,
+      "key": "kp-v2",
+      "raw": "{\"time_tag\": \"2003-01-02T00:00:00Z\", \"kp_index\": 4, \"estimated_kp\": 4.0}"
+    },
+    {
+      "offset": 1,
+      "key": "kp-v2",
+      "raw": "{\"time_tag\": \"2003-01-02T00:04:00Z\", \"kp_index\": 4, \"estimated_kp\": 4.33}"
+    },
+    {
+      "offset": 2,
+      "key": "kp-v2",
+      "raw": "{\"time_tag\": \"2003-01-02T00:04:30Z\", \"kp_index\": 5, \"estimated_kp\": 5.0}"
+    },
+    {
+      "offset": 3,
+      "key": "kp-v2",
+      "raw": "{\"time_tag\": \"2003-01-02T00:05:00Z\", \"kp_index\": 5, \"estimated_kp\": 5.33}"
+    },
+    {
+      "offset": 4,
+      "key": "kp-v2",
+      "raw": "{\"time_tag\": \"2003-01-02T00:14:00Z\", \"kp_index\": 6, \"estimated_kp\": 6.0}"
+    },
+    {
+      "offset": 5,
+      "key": "kp-v2",
+      "raw": "{\"time_tag\": \"2003-01-02T00:23:00Z\", \"kp_index\": 7, \"estimated_kp\": 7.0}"
+    },
+    {
+      "offset": 6,
+      "key": "kp-v2",
+      "raw": "{\"time_tag\": \"2003-01-02T00:02:00Z\", \"kp_index\": 4, \"estimated_kp\": 4.66}"
+    },
+    {
+      "offset": 7,
+      "key": "kp-v2",
+      "raw": "{\"time_tag\": \"2003-01-02T00:12:00Z\", \"kp_index\": 6, \"estimated_kp\": 6.66}"
+    },
+    {
+      "offset": 8,
+      "key": "kp-v2",
+      "raw": "{"
+    },
+    {
+      "offset": 9,
+      "key": "kp-v2",
+      "raw": "{\"time_tag\": \"2003-01-02T00:24:00Z\", \"kp_index\": 12, \"estimated_kp\": 9.0}"
+    }
+  ]
+}

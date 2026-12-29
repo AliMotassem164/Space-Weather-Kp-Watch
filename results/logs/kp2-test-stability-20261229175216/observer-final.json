@@ -1,0 +1,1097 @@
+{
+  "noaa": {
+    "at": "2026-12-29T17:57:06.470276Z",
+    "status": "Recent",
+    "error": null,
+    "data": {
+      "endpoint": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+      "received": "2026-12-29T17:56:46.089000+00:00",
+      "http": "200",
+      "count": 358,
+      "latest": {
+        "time_tag": "2026-12-29T17:51:00Z",
+        "kp_index": 3,
+        "estimated_kp": 2.67
+      }
+    }
+  },
+  "nifi": {
+    "at": "2026-12-29T17:57:06.542942Z",
+    "status": "Running",
+    "error": null,
+    "data": {
+      "processors": [
+        {
+          "name": "01 - NOAA live every minute",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 0,
+          "outgoing": 5,
+          "errors": 0
+        },
+        {
+          "name": "02 - NOAA fallback (manual)",
+          "state": "STOPPED",
+          "validation": "VALID",
+          "incoming": 0,
+          "outgoing": 0,
+          "errors": 0
+        },
+        {
+          "name": "03 - One FlowFile per observation",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 5,
+          "outgoing": 1790,
+          "errors": 0
+        },
+        {
+          "name": "04 - Extract three Kp fields",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 1790,
+          "outgoing": 1790,
+          "errors": 0
+        },
+        {
+          "name": "05 - Validate required fields and ranges",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 1790,
+          "outgoing": 1790,
+          "errors": 0
+        },
+        {
+          "name": "06 - Normalize timestamp to UTC",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 1790,
+          "outgoing": 1790,
+          "errors": 0
+        },
+        {
+          "name": "07 - Deduplicate by time_tag",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 1790,
+          "outgoing": 1790,
+          "errors": 0
+        },
+        {
+          "name": "08 - Active Kp >= 4",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 4,
+          "outgoing": 4,
+          "errors": 0
+        },
+        {
+          "name": "09 - Build standard three-field JSON",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 0,
+          "outgoing": 0,
+          "errors": 0
+        },
+        {
+          "name": "10 - Publish one JSON to space-kp",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 0,
+          "outgoing": 0,
+          "errors": 0
+        },
+        {
+          "name": "Count - Duplicate observations",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 1786,
+          "outgoing": 0,
+          "errors": 0
+        },
+        {
+          "name": "Count - Invalid field values",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 0,
+          "outgoing": 0,
+          "errors": 0
+        },
+        {
+          "name": "Count - Kafka published",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 0,
+          "outgoing": 0,
+          "errors": 0
+        },
+        {
+          "name": "Count - Quiet Kp < 4",
+          "state": "RUNNING",
+          "validation": "VALID",
+          "incoming": 4,
+          "outgoing": 0,
+          "errors": 0
+        },
+        {
+          "name": "EvaluateJsonPath",
+          "state": "STOPPED",
+          "validation": "VALID",
+          "incoming": 0,
+          "outgoing": 0,
+          "errors": 0
+        },
+        {
+          "name": "GenerateFlowFile",
+          "state": "STOPPED",
+          "validation": "VALID",
+          "incoming": 0,
+          "outgoing": 0,
+          "errors": 0
+        },
+        {
+          "name": "Inspect - Kafka failures (stopped)",
+          "state": "STOPPED",
+          "validation": "VALID",
+          "incoming": 0,
+          "outgoing": 0,
+          "errors": 0
+        },
+        {
+          "name": "Inspect - Processing failures (stopped)",
+          "state": "STOPPED",
+          "validation": "VALID",
+          "incoming": 0,
+          "outgoing": 0,
+          "errors": 0
+        }
+      ],
+      "failures": {
+        "Inspect - Kafka failures (stopped)": 0,
+        "Inspect - Processing failures (stopped)": 0
+      }
+    }
+  },
+  "kafka": {
+    "at": "2026-12-29T17:57:07.229681Z",
+    "status": "Connected",
+    "error": null,
+    "data": {
+      "topic": "space-kp",
+      "partitions": 1,
+      "leader": 1,
+      "replicas": 1,
+      "members": 0,
+      "first": 0,
+      "end": 456,
+      "messages": [
+        {
+          "offset": 454,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:59:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 453,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:58:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 452,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:57:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 451,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:56:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 450,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:55:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 449,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:54:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 448,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:53:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 447,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:52:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 446,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:51:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 445,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:50:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 444,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:49:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 443,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:48:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 442,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:47:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 441,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:46:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 440,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:45:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 439,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:44:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 438,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:43:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 437,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:42:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 436,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:41:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 435,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:40:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 434,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:39:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 433,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:38:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 432,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:37:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 431,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:36:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 430,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:35:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 429,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:34:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 428,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:33:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 427,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:32:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 426,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:31:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 425,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:30:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 424,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:29:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 423,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:28:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 422,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:27:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 421,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:26:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 420,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:25:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 419,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:24:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 418,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:23:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 417,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:22:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 416,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:21:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 415,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:20:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 414,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:19:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 413,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:18:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 412,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:17:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 411,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:16:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 410,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:15:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 409,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:14:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 408,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:13:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 407,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:12:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 406,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:11:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 405,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:10:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 404,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:09:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 403,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:08:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 402,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:07:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 401,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:06:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 400,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:05:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 399,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:04:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 398,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:03:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 397,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:02:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 396,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:01:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 395,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T08:00:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 394,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:59:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 393,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:58:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 392,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:57:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 391,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:56:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 390,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:55:00Z",
+            "kp_index": 4,
+            "estimated_kp": 3.67
+          }
+        },
+        {
+          "offset": 389,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:54:00Z",
+            "kp_index": 4,
+            "estimated_kp": 3.67
+          }
+        },
+        {
+          "offset": 388,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:53:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 387,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:52:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 386,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:51:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 385,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:50:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 384,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:49:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 383,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:48:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 382,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:47:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 381,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:46:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 380,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:45:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 379,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:44:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 378,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:43:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 377,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:42:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 376,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:41:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 375,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:40:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 374,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:39:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 373,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:38:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 372,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:37:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 371,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:36:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 370,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:35:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 369,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:34:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 368,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:33:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 367,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:32:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 366,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:31:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 365,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:30:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 364,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:29:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 363,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:28:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 362,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:27:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 361,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:26:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 360,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:25:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 359,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:24:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 358,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:23:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 357,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:22:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        },
+        {
+          "offset": 356,
+          "key": "kp-v2",
+          "payload": {
+            "time_tag": "2026-12-29T07:21:00Z",
+            "kp_index": 4,
+            "estimated_kp": 4.0
+          }
+        }
+      ]
+    }
+  },
+  "spark": {
+    "at": "2026-12-29T17:57:07.333403Z",
+    "status": "Stopped",
+    "error": null,
+    "data": {
+      "log": "kp2-spark-20261229-193512.log",
+      "watermark": 1798534140000,
+      "inputs": [],
+      "rows": [],
+      "batches": [],
+      "errors": 0,
+      "rejects": 0,
+      "commit": 6
+    }
+  }
+}

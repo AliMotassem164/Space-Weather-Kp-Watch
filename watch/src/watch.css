@@ -438,6 +438,32 @@ p {
   }
 }
 
+.counts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 16px;
+}
+.counts div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+}
+.counts dd {
+  margin: 0;
+  color: var(--ice);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.controls .level {
+  font-size: 13px;
+}
+.tools [aria-pressed="true"] {
+  color: var(--ice);
+}
 .bucket {
   padding: 16px 0;
   border-top: 1px solid var(--line);

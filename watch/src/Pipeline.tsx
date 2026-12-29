@@ -6,6 +6,7 @@ import {
   Layers,
   Terminal,
 } from "lucide-react";
+import { closedWindows } from "./windows";
 import { processors, type Sim } from "./engine";
 export const stages = [
   "NOAA API",
@@ -20,15 +21,17 @@ export function Pipeline({
   show,
   live,
   arrival,
+  newObservation,
   offset,
 }: {
   arrival?: string;
+  newObservation?: boolean;
   offset?: number;
   s: Sim;
   show: (p: string) => void;
   live?: string[];
 }) {
-  const step = s.step || (s.label.startsWith("Window") ? 14 : s.total ? 8 : 0);
+  const step = s.step || s.lastStep;
   const tone = s.label.startsWith("Quiet")
     ? "#59eabd"
     : /Rejected|Duplicate|Too late/.test(s.label)
@@ -37,7 +40,17 @@ export function Pipeline({
         ? "#ffbc6a"
         : undefined;
   const active =
-    step === 0 ? -1 : step < 3 ? 0 : step <= 10 ? 1 : Math.min(step - 9, 4);
+    step === 0
+      ? -1
+      : step < 3
+        ? 0
+        : step <= 10
+          ? 1
+          : step === 11
+            ? 2
+            : step <= 13
+              ? 3
+              : 4;
   return (
     <footer className="glass">
       <div className="row">
@@ -69,7 +82,7 @@ export function Pipeline({
             {i > 0 && (
               <i className={!live && active >= i ? "passed" : ""}>
                 {live &&
-                  ((i === 1 && arrival) || (i === 2 && offset != null)) && (
+                  ((i === 1 && newObservation && arrival) || (i === 2 && offset != null)) && (
                     <em
                       key={i === 1 ? arrival : offset}
                       style={{ animation: "travel 1.4s linear forwards" }}
@@ -103,7 +116,7 @@ export function Pipeline({
                           " excluded",
                         s.published + " published",
                         s.spark.parsed + " parsed",
-                        s.spark.rows.length + " windows",
+                        closedWindows(s.spark) + " closed",
                       ][i]}
                 </small>
               </span>
@@ -119,6 +132,40 @@ export function SimulationDetail({ s, p }: { s: Sim; p: string }) {
   return (
     <>
       <b className="eyebrow">Simulated data</b>
+      {i >= 0 && <p>Local simulation · No service calls</p>}
+      {i === 4 && (
+        <>
+          <h3>{s.status} · Current experiment</h3>
+          <dl className="counts">
+            {Object.entries({
+              Generated: s.total,
+              Validated: s.validated,
+              Rejected: s.invalid,
+              Duplicates: s.duplicates,
+              Quiet: s.quiet,
+              Active: s.active,
+              "Kafka published": s.published,
+              "Spark consumed": s.consumed,
+              "Parse errors": s.parseErrors,
+              "Spark processed": s.spark.parsed,
+              "Too late": s.spark.late,
+              "Aggregated readings": s.spark.parsed - s.spark.late,
+              "Window groups": s.spark.rows.length,
+              "Completed windows": closedWindows(s.spark),
+            }).map(([key, value]) => (
+              <div key={key}>
+                <dt>{key}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+          <p>
+            Validation comes before deduplication. Completed windows count
+            distinct UTC intervals closed by the watermark. A finished run can
+            still have open groups.
+          </p>
+        </>
+      )}
       {i === 0 && (
         <>
           <p>Generated in memory · {s.total} received</p>
@@ -155,6 +202,9 @@ export function SimulationDetail({ s, p }: { s: Sim; p: string }) {
                 <pre key={m.offset}>{JSON.stringify(m, null, 2)}</pre>
               ))}
         </>
+      )}
+      {p === "Execution logs" && (
+        <p>{s.status} · Latest 200 local events, newest first</p>
       )}
       {p === "Execution logs" && (
         <pre>{s.logs.join("\n") || "No events yet"}</pre>

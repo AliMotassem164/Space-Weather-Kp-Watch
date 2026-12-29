@@ -15,8 +15,11 @@ export function scene(host: HTMLElement, get: () => View) {
     star = new T.Group();
   world.add(globe, star);
   const loader = new T.TextureLoader();
+  let dirty = true;
   const textures = ["day.jpg", "clouds.png", "night.png", "sun.jpg"].map((x) =>
-    loader.load("/" + x),
+    loader.load("/" + x, () => {
+      dirty = true;
+    }),
   );
   textures[3].wrapS = textures[3].wrapT = T.RepeatWrapping;
   const time = { value: 0 },
@@ -133,14 +136,22 @@ export function scene(host: HTMLElement, get: () => View) {
     angle = 0,
     tilt = 0.14,
     reset = 0;
+  let previous: View | undefined;
+  const angles = [
+    { angle, tilt },
+    { angle, tilt },
+  ];
   canvas.onpointerdown = (e) => canvas.setPointerCapture(e.pointerId);
   canvas.onpointermove = (e) => {
     if (canvas.hasPointerCapture(e.pointerId)) {
+      dirty = true;
       angle += e.movementX * 0.009;
       tilt = T.MathUtils.clamp(tilt + e.movementY * 0.009, -1, 1);
     }
   };
   const resize = new ResizeObserver(() => {
+    if (!host.clientWidth || !host.clientHeight) return;
+    dirty = true;
     width = (8 * host.clientWidth) / host.clientHeight;
     cam.left = -width / 2;
     cam.right = width / 2;
@@ -150,7 +161,19 @@ export function scene(host: HTMLElement, get: () => View) {
   resize.observe(host);
   renderer.setAnimationLoop((now) => {
     const v = get();
+    if (document.hidden) return;
     if (v.low && now - last < 32) return;
+    // Keep one WebGL context across mode switches. Avoid redrawing a paused scene.
+    if (previous && previous.live !== v.live) {
+      angles[Number(previous.live)] = { angle, tilt };
+      ({ angle, tilt } = angles[Number(v.live)]);
+    }
+    if (v.paused && !dirty && previous === v) {
+      last = now;
+      return;
+    }
+    previous = v;
+    dirty = false;
     const dt =
       T.MathUtils.clamp((now - last) / 1000, 0, 0.1) *
       (v.paused ? 0 : Math.sqrt(v.speed));

@@ -1,4 +1,4 @@
-import { names, type Feed } from "./live";
+import { ageAtSample, names, type Feed } from "./live";
 import { stages } from "./Pipeline";
 import WindowView from "./WindowView";
 export default function LiveDetail({
@@ -40,7 +40,7 @@ export default function LiveDetail({
         )}
         {w && (
           <pre>
-            {w.log} · {w.errors} errors · {w.rejects} printed rejects
+            {spark?.status === "Container up" ? "Current runner" : "Historical console"} · {w.log || "No matching log"} · {w.errors} errors · {w.rejects} printed rejects
           </pre>
         )}
       </>
@@ -58,6 +58,7 @@ export default function LiveDetail({
             Last retained success · {a.received}
             <br />
             HTTP {a.http} · {a.count} observations
+            <br/>Latest reading · {ageAtSample(noaa!.at,a.latest.time_tag)}
           </p>
           <pre>{JSON.stringify(a.latest, null, 2)}</pre>
         </>
@@ -88,15 +89,15 @@ export default function LiveDetail({
             Partition 0 · earliest {k.first} · end {k.end} (exclusive)
           </p>
           <p>
-            {k.messages.length} committed records in last 100 offsets. Prior
+            Retained Kafka history · {k.messages.length} committed records in last 100 offsets. Prior
             tests may be present. NiFi published{" "}
             {n?.processors.find((x) => x.name.includes("Kafka published"))
               ?.incoming ?? "unknown"}{" "}
             in five minutes.
           </p>
           <p>
-            Last logged Spark input offset{" "}
-            {w?.inputs.at(-1)?.offset ?? "unknown"} · assigned consumer group
+            Highest printed Spark offset in {w?.log || "the sampled log"}{" "}
+            {w?.inputs.length ? w.inputs.reduce((max,row)=>Math.max(max,row.offset),-1) : "unknown"} · assigned consumer group
             members {k.members ?? "unknown"}. Direct partition readers are
             outside this count.
           </p>
@@ -126,13 +127,15 @@ export default function LiveDetail({
               : "Historical console"}{" "}
             · {w.log || "No matching log"}
             <br />
-            Window batches {w.batches.join(", ") || "—"} · checkpoint{" "}
+            {spark?.status==="Container up" ? "Container visible. Check the batch evidence below." : "No current query verified."}
+            <br/>
+            Window batches {w.batches.join(", ") || "—"} · latest committed checkpoint{" "}
             {w.commit ?? "unknown"}
           </p>
           <WindowView
             rows={w.rows}
             mark={w.watermark}
-            event={w.inputs.at(-1)?.event}
+
           />
           {i === 3 && (
             <>

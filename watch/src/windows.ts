@@ -26,13 +26,13 @@ export function aggregate(prev: ReturnType<typeof windows>, r: Reading) {
     (x) => x.start_utc === start_utc && x.kp_index === r.kp_index,
   );
   const readings = (old?.readings ?? 0) + 1;
-  const sum = (prev.sums[key] || 0) + Math.round(r.estimated_kp * 1000);
+  const sum = (prev.sums[key] || 0) + r.estimated_kp;
   const row = {
     start_utc,
     end_utc: new Date(end).toISOString(),
     kp_index: r.kp_index,
     readings,
-    avg_estimated_kp: Math.round(sum / readings) / 1000,
+    avg_estimated_kp: Math.round((sum / readings + 1e-12) * 1000) / 1000,
   };
   return {
     ...next,
@@ -40,4 +40,11 @@ export function aggregate(prev: ReturnType<typeof windows>, r: Reading) {
     rows: [row, ...prev.rows.filter((x) => x !== old)],
     sums: { ...prev.sums, [key]: sum },
   };
+}
+export function closedWindows(s: ReturnType<typeof windows>) {
+  return new Set(
+    s.rows
+      .filter((r) => Date.parse(r.end_utc) <= s.watermark)
+      .map((r) => r.start_utc),
+  ).size;
 }

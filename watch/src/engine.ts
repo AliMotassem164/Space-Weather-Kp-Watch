@@ -1,4 +1,17 @@
 import { aggregate, windows } from "./windows.ts";
+// These presentation bands are intentionally separate from the Live labels.
+export const bands = [
+  "Quiet",
+  "Quiet",
+  "Quiet",
+  "Quiet",
+  "Minor Storm",
+  "Minor Storm",
+  "Moderate to Strong Storm",
+  "Moderate to Strong Storm",
+  "Severe Storm",
+  "Severe Storm",
+];
 export const levels = [
   "Quiet",
   "Quiet",
@@ -14,7 +27,8 @@ export const levels = [
 export const presets: Record<string, number> = {
   "Quiet conditions": 2,
   "Active conditions": 5,
-  "Severe storm": 8,
+  "Strong storm": 7,
+  "Severe storm": 9,
   "Invalid observation": 5,
   "Duplicate observation": 5,
   "Late arrival": 5,
@@ -48,14 +62,42 @@ export const processors = [
 export const iso = (t: number) => new Date(t).toISOString().replace(".000", "");
 const utc = (tag: string) =>
   tag.replace(" ", "T").replace(/(Z|\+00:00)?$/, "Z");
+function timestamp(tag: unknown) {
+  if (
+    typeof tag !== "string" ||
+    !/^\d{4}-\d\d-\d\d[ T]\d\d:\d\d:\d\d(?:\.\d{1,3})?(?:Z|\+00:00)?$/.test(tag)
+  )
+    return false;
+  const normalized = utc(tag);
+  const millis = Date.parse(normalized);
+  return (
+    Number.isFinite(millis) &&
+    iso(millis).slice(0, 19) === normalized.slice(0, 19)
+  );
+}
 export const valid = (r: Reading) =>
-  Number.isFinite(Date.parse(utc(r.time_tag))) &&
+  timestamp(r?.time_tag) &&
   Number.isInteger(r.kp_index) &&
   r.kp_index >= 0 &&
   r.kp_index <= 9 &&
   Number.isFinite(r.estimated_kp) &&
   r.estimated_kp >= 0 &&
   r.estimated_kp <= 9;
+// Round-trip the same public JSON fields that cross the real broker.
+export function parseMessage(text: string): Reading | null {
+  try {
+    const data = JSON.parse(text);
+    if (
+      !valid(data) ||
+      Object.keys(data).length !== 3 ||
+      !data.time_tag.endsWith("Z")
+    )
+      return null;
+    return data;
+  } catch {
+    return null;
+  }
+}
 export function empty() {
   return {
     spark: windows(),
@@ -65,6 +107,12 @@ export function empty() {
     seen: new Set<string>(),
     current: null as Reading | null,
     next: 0,
+    validated: 0,
+    active: 0,
+    parseErrors: 0,
+    consumed: 0,
+    parsedRecord: null as Reading | null,
+    lastStep: 0,
     invalid: 0,
     duplicates: 0,
     quiet: 0,
@@ -78,6 +126,8 @@ export function empty() {
 export type Sim = ReturnType<typeof empty>;
 export function start(s: Sim, c: Config, single = false): Sim {
   if (s.queue.length) return s;
+  // Run starts a new experiment. Generate appends to the current one.
+  if (!single) s = empty();
   let next = s.next || Math.floor(Date.now() / 300000) * 300000;
   const queue: Reading[] = [];
   const duplicate = c.scenario === "Duplicate observation";
@@ -92,7 +142,7 @@ export function start(s: Sim, c: Config, single = false): Sim {
     queue.push(r);
     if (duplicate) queue.push({ ...r });
     if (c.scenario === "Late arrival") {
-      queue.push({ ...r, time_tag: iso(next - 960000) });
+      queue.push({ ...r, time_tag: iso(next - 961000) });
     }
     next += c.interval * 1000;
   }
@@ -116,13 +166,18 @@ export function tick(s: Sim): Sim {
     label = "NOAA · Kp " + r.kp_index;
     n.step = 2;
   }
+  if (step === 5 && valid(r)) n.validated++;
   if (step === 5 && !valid(r)) {
     n.invalid++;
-    label = "Rejected · invalid Kp";
+    label = "Rejected · invalid fields or time";
     done = true;
   }
   if (step === 6)
-    n.current = { ...r, time_tag: iso(Date.parse(utc(r.time_tag))) };
+    n.current = {
+      time_tag: iso(Date.parse(utc(r.time_tag))),
+      kp_index: r.kp_index,
+      estimated_kp: r.estimated_kp,
+    };
   if (step === 7) {
     const tag = n.current!.time_tag;
     if (n.seen.has(tag)) {
@@ -131,7 +186,10 @@ export function tick(s: Sim): Sim {
       done = true;
     } else n.seen = new Set(n.seen).add(tag);
   }
-  if (step === 8) label = "Active · Kp ≥ 4";
+  if (step === 8 && r.kp_index >= 4) {
+    n.active++;
+    label = "Active · Kp ≥ 4";
+  }
   if (step === 8 && r.kp_index < 4) {
     n.quiet++;
     label = "Quiet · Kp below 4";
@@ -144,10 +202,19 @@ export function tick(s: Sim): Sim {
       ...s.messages,
     ].slice(0, 100);
   }
-  if (step === 12) label = "Spark · parse event time";
+  if (step === 12) {
+    n.consumed++;
+    n.parsedRecord = parseMessage(JSON.stringify(s.messages[0]?.payload));
+    label = "Spark · parse event time";
+    if (!n.parsedRecord) {
+      n.parseErrors++;
+      done = true;
+      label = "Rejected · message schema";
+    }
+  }
   if (step === 13) label = "Aggregate · group by UTC window and Kp";
   if (step === 14) {
-    n.spark = aggregate(s.spark, n.current!);
+    n.spark = aggregate(s.spark, n.parsedRecord!);
     label =
       n.spark.late > s.spark.late
         ? "Too late · window closed"
@@ -155,7 +222,17 @@ export function tick(s: Sim): Sim {
     done = true;
   }
   n.label = label;
-  n.logs = [r.time_tag.slice(11, 19) + "  " + label, ...s.logs].slice(0, 200);
+  n.lastStep = step;
+  n.logs = [
+    String(r.time_tag).slice(0, 19) +
+      " UTC · #" +
+      n.total +
+      " · Kp " +
+      r.kp_index +
+      " · " +
+      label,
+    ...s.logs,
+  ].slice(0, 200);
   if (done) {
     n.queue = n.queue.slice(1);
     n.step = 0;

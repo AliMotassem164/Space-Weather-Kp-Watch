@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { scene } from "./scene";
 export type View = {
+  live: boolean;
   kp: number;
   paused: boolean;
   speed: number;

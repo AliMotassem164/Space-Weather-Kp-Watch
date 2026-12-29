@@ -1,5 +1,5 @@
 import { Play, Pause, RotateCcw, Plus, SlidersHorizontal } from "lucide-react";
-import { levels, presets, type Config, type Sim } from "./engine";
+import { bands, presets, type Config, type Sim } from "./engine";
 export function Controls({
   c,
   set,
@@ -23,7 +23,7 @@ export function Controls({
       kp,
       scenario:
         Object.keys(presets)
-          .slice(0, 3)
+          .slice(0, 4)
           .find((k) => presets[k] === kp) || "Custom",
     });
   }
@@ -55,17 +55,17 @@ export function Controls({
         onChange={(e) => kp(+e.target.value)}
       />
       <div className="ticks">
-        {levels.map((_, i) => (
+        {bands.map((_, i) => (
           <span key={i}>{i}</span>
         ))}
       </div>
       <div
         className="level"
         style={{
-          color: c.kp >= 7 ? "#ff7878" : c.kp >= 4 ? "#ffb55c" : "#59eabd",
+          color: c.kp >= 8 ? "#ff7878" : c.kp >= 4 ? "#ffb55c" : "#59eabd",
         }}
       >
-        ●　{levels[c.kp]}
+        Demo · {bands[c.kp]}
       </div>
       <label>
         Scenario
@@ -95,6 +95,7 @@ export function Controls({
               ? "Pairs"
               : ["Readings", "Interval", "Speed"][i]}
             <select
+              aria-label={["Readings", "Interval", "Speed"][i]}
               disabled={
                 (key !== "speed" && busy) ||
                 (key === "count" && c.scenario === "Duplicate observation")
@@ -143,7 +144,9 @@ export function Controls({
       </div>
       <button className="generate" disabled={busy} onClick={() => run(true)}>
         <Plus />
-        Generate observation
+        {["Duplicate observation", "Late arrival"].includes(c.scenario)
+          ? "Generate pair"
+          : "Generate observation"}
       </button>
     </section>
   );

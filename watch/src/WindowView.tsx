@@ -6,7 +6,9 @@ export default function Windows({
   parsed,
   event,
   samples = [],
+  parsedRecord,
 }: {
+  parsedRecord?: import("./engine").Reading | null;
   samples?: import("./engine").Reading[];
   rows: Bucket[];
   mark?: number;
@@ -25,9 +27,9 @@ export default function Windows({
       {event && <pre>Event　{event}</pre>}
       <p>Watermark　{mark ? new Date(mark).toISOString() : "Unavailable"}</p>
       <p>
-        In simulation, the watermark follows the latest event by 10 minutes. An
-        event can still update an older window until its end reaches the
-        watermark. Spark console rows are updates and may change.
+        {parsed === undefined
+          ? "The watermark comes from the latest committed checkpoint. It may differ from the console batch. Rows are printed updates, not a snapshot of every window."
+          : "In simulation, the watermark follows the latest event by 10 minutes. An event can still update an older window until its end reaches the watermark. Spark console rows are updates and may change."}
       </p>
       {!rows.length && <p>No window updates</p>}
       {rows.map((r, i) => (
@@ -42,7 +44,15 @@ export default function Windows({
                 (Date.parse(event || "") - Date.parse(r.start_utc)) / 60000,
               );
               return (
-                <div key={j} className={minute === j ? "lit" : ""}>
+                <div
+                  key={j}
+                  className={
+                    minute === j &&
+                    (!parsedRecord || parsedRecord.kp_index === r.kp_index)
+                      ? "lit"
+                      : ""
+                  }
+                >
                   +{j}m
                 </div>
               );
@@ -54,8 +64,8 @@ export default function Windows({
           {mark > 0 && (
             <p>
               {Date.parse(r.end_utc) <= mark
-                ? "Behind watermark"
-                : "Ahead of watermark"}
+                ? "Closed · behind watermark"
+                : "Open · ahead of watermark"}
             </p>
           )}
         </section>
