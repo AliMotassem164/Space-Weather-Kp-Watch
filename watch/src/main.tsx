@@ -1,0 +1,278 @@
+import { createRoot } from "react-dom/client";
+import { useState, useEffect, lazy, Suspense } from "react";
+import {
+  Orbit,
+  Radio,
+  Box,
+  Settings,
+  Activity,
+  X,
+  Plus,
+  Minus,
+  Scan,
+  Layers,
+} from "lucide-react";
+import "@fontsource-variable/inter";
+import "./style.css";
+import "./watch.css";
+import Space from "./Space";
+import { Controls } from "./Controls";
+import { Pipeline, SimulationDetail } from "./Pipeline";
+import { names, useFeed } from "./live";
+const LiveDetail = lazy(() => import("./LiveDetail"));
+import { levels, empty, initial, start, toggle, tick } from "./engine";
+
+const Windows = lazy(() => import("./WindowView"));
+function Shell() {
+  const [panel, show] = useState("");
+  const [live, mode] = useState(false);
+  const [s, update] = useState(empty),
+    [c, set] = useState(initial);
+  const [low, quality] = useState(false),
+    [fields, lines] = useState(true),
+    [zoom, scale] = useState(1),
+    [home, center] = useState(0);
+  const feed = useFeed(live),
+    latest = feed.noaa?.data?.latest;
+  const states = names.map((n) => feed[n]?.status || "Connecting");
+  const health = states.includes("Connecting")
+    ? "Connecting"
+    : states.some((x) =>
+          [
+            "Timeout",
+            "Unavailable",
+            "Check flow",
+            "Check age",
+            "Partial",
+            "Stopped",
+            "Unknown",
+          ].includes(x),
+        )
+      ? "Check services"
+      : "Service status";
+  function reset() {
+    update(empty());
+    set(initial);
+    scale(1);
+    center((x) => x + 1);
+  }
+  useEffect(() => {
+    if (live || s.status !== "Running") return;
+    const timer = setTimeout(
+      () => update(tick),
+      ([2, 10, 11, 13].includes(s.step) ? 740 : 385) / c.speed,
+    );
+    return () => clearTimeout(timer);
+  }, [s, c.speed, live]);
+  useEffect(() => {
+    function key(e: KeyboardEvent) {
+      if (e.key === "Escape") show("");
+    }
+    window.addEventListener("keydown", key);
+    return () => window.removeEventListener("keydown", key);
+  }, []);
+  return (
+    <>
+      <header>
+        <strong>
+          <Orbit />
+          Space Weather Kp Watch <small>v2.0</small>
+        </strong>
+        <nav>
+          <button
+            className={!live ? "on" : ""}
+            onClick={() => {
+              show("");
+              mode(false);
+            }}
+          >
+            <Box />
+            Simulation
+          </button>
+          <button
+            className={live ? "on" : ""}
+            onClick={() => {
+              show("");
+              mode(true);
+            }}
+          >
+            <Radio />
+            Live
+          </button>
+        </nav>
+        <div className="row">
+          <button onClick={() => show("System health")}>
+            <Activity />
+            {live ? health : "Local simulation"}
+          </button>
+          <button aria-label="Settings" onClick={() => show("Settings")}>
+            <Settings />
+          </button>
+        </div>
+      </header>
+      <main
+        style={{ "--travel": 0.74 / c.speed + "s" } as React.CSSProperties}
+        className={!live && s.status === "Paused" ? "paused" : ""}
+      >
+        <div className="sky">
+          <Space
+            key={String(live)}
+            {...{
+              kp: live ? (latest?.kp_index ?? 0) : c.kp,
+              paused: live ? !latest : s.status === "Paused",
+              speed: live ? 1 : c.speed,
+              low,
+              fields,
+              zoom,
+              home,
+            }}
+          />
+          <div className="tag eyebrow">
+            {live ? "Live mode" : "Simulated data"}　 ·　
+            {live ? states[0] : s.status}
+          </div>
+          <div className="tools glass">
+            {[Plus, Minus, Scan, Layers].map((I, i) => (
+              <button
+                key={i}
+                title={
+                  ["Zoom in", "Zoom out", "Reset view", "Magnetic field"][i]
+                }
+                onClick={() => {
+                  if (i === 0) scale(Math.min(1.65, zoom + 0.15));
+                  if (i === 1) scale(Math.max(0.55, zoom - 0.15));
+                  if (i === 2) {
+                    scale(1);
+                    center(home + 1);
+                  }
+                  if (i === 3) lines(!fields);
+                }}
+              >
+                <I />
+              </button>
+            ))}
+          </div>
+          {zoom === 1 && (
+            <>
+              <span className="caption sol">Sun</span>
+              <span className="caption terra">Earth</span>
+            </>
+          )}
+          <small className="note">
+            Illustrative model · Drag Earth to rotate
+          </small>
+        </div>
+        {!live && (
+          <Controls
+            {...{
+              s,
+              c,
+              set,
+              run: (one) => update(start(s, c, one)),
+              pause: () => update(toggle),
+              reset,
+            }}
+          />
+        )}
+        {live && (
+          <section className="glass controls">
+            <div className="eyebrow">NOAA · NiFi provenance</div>
+            <h2 style={{ marginTop: 20 }}>
+              Kp {latest?.kp_index ?? "—"}　{latest && levels[latest.kp_index]}
+            </h2>
+            <p>
+              {latest?.time_tag || "No observation available"}
+              <br />
+              Estimated Kp　{latest?.estimated_kp ?? "—"}
+            </p>
+            <p>
+              {feed.noaa?.error || feed.noaa?.status} · HTTP{" "}
+              {feed.noaa?.data?.http ?? "—"}
+            </p>
+            <button className="square" onClick={() => show("NOAA API")}>
+              Inspect response
+            </button>
+            <p>Simulation comparison</p>
+            <b>SIMULATED DATA · Kp {c.kp}</b>
+            <p>
+              {levels[c.kp]} · {c.scenario}
+              {c.scenario === "Invalid observation" ? " (injects 12)" : ""}
+            </p>
+          </section>
+        )}
+        <Pipeline
+          s={s}
+          show={show}
+          live={
+            live
+              ? [
+                  ...states,
+                  feed.spark?.data
+                    ? feed.spark.data.rows.length + " log rows"
+                    : "Unavailable",
+                ]
+              : undefined
+          }
+          arrival={latest?.time_tag}
+          offset={feed.kafka?.data?.messages[0]?.offset}
+        />
+      </main>
+      {panel && (
+        <aside role="dialog" aria-label={panel}>
+          <button
+            style={{ float: "right" }}
+            aria-label="Close"
+            onClick={() => show("")}
+          >
+            <X />
+          </button>
+          <h2>{panel}</h2>
+          {panel === "Settings" && (
+            <>
+              <label>
+                <input
+                  type="checkbox"
+                  checked={low}
+                  onChange={() => quality(!low)}
+                />{" "}
+                Lower GPU load
+              </label>
+              <label>
+                <input
+                  type="checkbox"
+                  checked={fields}
+                  onChange={() => lines(!fields)}
+                />{" "}
+                Magnetic field lines
+              </label>
+              <p>
+                Solar wind, field compression and polar light are artistic
+                responses to Kp. Sizes, distances and speeds are illustrative.
+              </p>
+            </>
+          )}
+          {panel === "System health" && !live && (
+            <p>Local simulation · No infrastructure connections required.</p>
+          )}
+          {live && panel !== "Settings" && (
+            <Suspense>
+              <LiveDetail feed={feed} p={panel} />
+            </Suspense>
+          )}
+          {!live && <SimulationDetail s={s} p={panel} />}
+          {!live && ["Apache Spark", "Results"].includes(panel) && (
+            <Suspense>
+              <Windows
+                samples={s.messages.map((m) => m.payload)}
+                {...s.spark}
+                mark={s.spark.watermark}
+                event={s.messages[0]?.payload.time_tag}
+              />
+            </Suspense>
+          )}
+        </aside>
+      )}
+    </>
+  );
+}
+createRoot(document.getElementById("root")!).render(<Shell />);
