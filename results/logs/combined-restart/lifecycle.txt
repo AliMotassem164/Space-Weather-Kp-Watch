@@ -1,0 +1,6 @@
+﻿Received trapped signal, beginning shutdown...
+2026-12-22 16:04:26,263 INFO [pool-2-thread-2] org.apache.nifi.NiFi Application Server shutdown started
+2026-12-22 16:04:44,806 INFO [main] org.apache.nifi.bootstrap.Command NiFi PID [76] shutdown completed
+2026-12-22 16:04:26,263 INFO [pool-2-thread-2] org.apache.nifi.NiFi Application Server shutdown started
+2026-12-22 16:05:16,196 INFO [main] org.apache.nifi.BootstrapListener Started Bootstrap Listener, Listening for incoming requests on port 45643
+2026-12-22 16:05:16,357 INFO [main] org.apache.nifi.nar.NarUnpacker Expanding 134 NAR files started

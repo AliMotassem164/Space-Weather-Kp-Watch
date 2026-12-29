@@ -1,0 +1,145 @@
+[
+  {
+    "at": "2026-12-22 15:32:41,898",
+    "processor": "Count - Quiet Kp < 4",
+    "time_tag": "2024-05-11T00:00:00Z",
+    "kp_index": "3",
+    "estimated_kp": "3.33",
+    "fragment.count": "6",
+    "fragment.identifier": "9e7bc703-6ee1-43d3-9ac4-09b7a077e38d",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "2a6fe2a1-0858-47a5-81d5-c5ca63efd85e"
+  },
+  {
+    "at": "2026-12-22 15:32:41,898",
+    "processor": "Count - Quiet Kp < 4",
+    "time_tag": "2024-05-11T00:04:00Z",
+    "kp_index": "2",
+    "estimated_kp": "2.33",
+    "fragment.count": "6",
+    "fragment.identifier": "9e7bc703-6ee1-43d3-9ac4-09b7a077e38d",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "155385a3-8da1-48ee-9a8e-1a8683474b3a"
+  },
+  {
+    "at": "2026-12-22 15:32:42,091",
+    "processor": "Count - Kafka published",
+    "time_tag": "2024-05-11T00:01:00Z",
+    "kp_index": "4",
+    "estimated_kp": "4.0",
+    "fragment.count": "6",
+    "fragment.identifier": "9e7bc703-6ee1-43d3-9ac4-09b7a077e38d",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "eeb65765-eaba-4b37-8858-915c56d37c39"
+  },
+  {
+    "at": "2026-12-22 15:32:42,091",
+    "processor": "Count - Kafka published",
+    "time_tag": "2024-05-11T00:02:00Z",
+    "kp_index": "4",
+    "estimated_kp": "4.33",
+    "fragment.count": "6",
+    "fragment.identifier": "9e7bc703-6ee1-43d3-9ac4-09b7a077e38d",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "4539ae83-0ba7-41c1-a8a0-7b021347b9f3"
+  },
+  {
+    "at": "2026-12-22 15:32:42,091",
+    "processor": "Count - Kafka published",
+    "time_tag": "2024-05-11T00:03:00Z",
+    "kp_index": "5",
+    "estimated_kp": "5.0",
+    "fragment.count": "6",
+    "fragment.identifier": "9e7bc703-6ee1-43d3-9ac4-09b7a077e38d",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "62145289-48a7-4972-a7ed-7db0e9c2c78b"
+  },
+  {
+    "at": "2026-12-22 15:32:42,091",
+    "processor": "Count - Kafka published",
+    "time_tag": "2024-05-11T00:05:00Z",
+    "kp_index": "5",
+    "estimated_kp": "5.33",
+    "fragment.count": "6",
+    "fragment.identifier": "9e7bc703-6ee1-43d3-9ac4-09b7a077e38d",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "ee7c7bc1-c3a2-4e03-b630-f05f8546ce8b"
+  },
+  {
+    "at": "2026-12-22 15:33:01,915",
+    "processor": "Count - Duplicate observations",
+    "time_tag": "2024-05-11T00:00:00Z",
+    "kp_index": "3",
+    "estimated_kp": "3.33",
+    "fragment.count": "7",
+    "fragment.identifier": "f8599fff-1b0e-41bf-93c9-ece6964e240e",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "d7a32a1f-5088-4207-b1ec-4848df2f72fa"
+  },
+  {
+    "at": "2026-12-22 15:33:01,915",
+    "processor": "Count - Duplicate observations",
+    "time_tag": "2024-05-11T00:01:00Z",
+    "kp_index": "4",
+    "estimated_kp": "4.0",
+    "fragment.count": "7",
+    "fragment.identifier": "f8599fff-1b0e-41bf-93c9-ece6964e240e",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "a327cf2e-a3ac-4326-ae57-df464db96553"
+  },
+  {
+    "at": "2026-12-22 15:33:01,915",
+    "processor": "Count - Duplicate observations",
+    "time_tag": "2024-05-11T00:02:00Z",
+    "kp_index": "4",
+    "estimated_kp": "4.33",
+    "fragment.count": "7",
+    "fragment.identifier": "f8599fff-1b0e-41bf-93c9-ece6964e240e",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "957426ee-fd45-41dc-a87e-61a3e2584f03"
+  },
+  {
+    "at": "2026-12-22 15:33:01,916",
+    "processor": "Count - Duplicate observations",
+    "time_tag": "2024-05-11T00:03:00Z",
+    "kp_index": "5",
+    "estimated_kp": "5.0",
+    "fragment.count": "7",
+    "fragment.identifier": "f8599fff-1b0e-41bf-93c9-ece6964e240e",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "87cb3e28-daad-4d4b-9332-81af1dc8f5e4"
+  },
+  {
+    "at": "2026-12-22 15:33:01,916",
+    "processor": "Count - Duplicate observations",
+    "time_tag": "2024-05-11T00:04:00Z",
+    "kp_index": "2",
+    "estimated_kp": "2.33",
+    "fragment.count": "7",
+    "fragment.identifier": "f8599fff-1b0e-41bf-93c9-ece6964e240e",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "c3a15569-0fcc-41ac-815b-c3633d5cc578"
+  },
+  {
+    "at": "2026-12-22 15:33:01,916",
+    "processor": "Count - Invalid field values",
+    "time_tag": "2024-05-11T00:06:00",
+    "kp_index": "10",
+    "estimated_kp": "5.0",
+    "fragment.count": "7",
+    "fragment.identifier": "f8599fff-1b0e-41bf-93c9-ece6964e240e",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "39a40094-4e09-4d29-8dcf-5b175d960400"
+  },
+  {
+    "at": "2026-12-22 15:33:01,959",
+    "processor": "Count - Duplicate observations",
+    "time_tag": "2024-05-11T00:05:00Z",
+    "kp_index": "5",
+    "estimated_kp": "5.33",
+    "fragment.count": "7",
+    "fragment.identifier": "f8599fff-1b0e-41bf-93c9-ece6964e240e",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "uuid": "c61631c2-9112-4780-b1d0-229bc72de1b3"
+  }
+]

@@ -1,0 +1,10 @@
+﻿Received trapped signal, beginning shutdown...
+2026-12-22 16:12:52,241 INFO [pool-2-thread-2] org.apache.nifi.NiFi Application Server shutdown started
+2026-12-22 16:12:56,310 INFO [main] org.apache.nifi.bootstrap.Command NiFi PID [74] shutdown completed
+2026-12-22 16:12:52,241 INFO [pool-2-thread-2] org.apache.nifi.NiFi Application Server shutdown started
+2026-12-22 16:13:07,355 INFO [main] org.apache.nifi.nar.NarUnpacker Expanded 134 NAR files in 4.781 seconds (4781295744 ns)
+2026-12-22 16:13:30,705 INFO [main] org.apache.nifi.wali.HashMapSnapshot org.apache.nifi.wali.HashMapSnapshot@10f535a6 restored 0 Records and 0 Swap Files from Snapshot, ending with Transaction ID 183478
+2026-12-22 16:13:31,733 INFO [main] o.a.n.c.s.VersionedFlowSynchronizer Successfully synchronized dataflow with the proposed flow in 1208 millis
+2026-12-22 16:13:31,734 INFO [main] o.apache.nifi.controller.FlowController Successfully synchronized controller with proposed flow. Flow contains the following number of components: {Processors=24, Controller Services=2, Reporting Tasks=0, Process Groups=1, Remote Process Groups=0, Parameter Providers=0, Flow Registry Clients=0, Local Input Ports=0, Local Output Ports=0, Public Input Ports=0, Public Output Ports=0}
+2026-12-22 16:13:32,280 INFO [main] o.a.n.w.c.ApplicationStartupContextListener Flow Controller started successfully.
+2026-12-22 16:13:38,565 INFO [main] org.apache.nifi.web.server.JettyServer NiFi has started. The UI is available at the following URLs:

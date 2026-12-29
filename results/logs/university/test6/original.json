@@ -1,0 +1,40 @@
+{
+  "id": "8592c6ee-01a2-1000-726d-73edd964a4b2",
+  "versionedComponentId": "407b744b-94b7-39cc-bc6e-e3d54e9918e0",
+  "parentGroupId": "8592723a-01a2-1000-4314-ec76557e740f",
+  "source": {
+    "id": "8592bbea-01a2-1000-e0c9-2557e304b97c",
+    "versionedComponentId": "016f2fe2-0edd-3289-9d39-865aa94e2512",
+    "type": "PROCESSOR",
+    "groupId": "8592723a-01a2-1000-4314-ec76557e740f",
+    "name": "02 - NOAA fallback (manual)",
+    "running": false,
+    "comments": ""
+  },
+  "destination": {
+    "id": "8592bc8a-01a2-1000-f082-f7939f28f89a",
+    "versionedComponentId": "b0d5fa86-f870-314e-964b-6f255d37f74f",
+    "type": "PROCESSOR",
+    "groupId": "8592723a-01a2-1000-4314-ec76557e740f",
+    "name": "03 - One FlowFile per observation",
+    "running": true,
+    "comments": ""
+  },
+  "name": "Real NOAA saved snapshot",
+  "labelIndex": 1,
+  "zIndex": 0,
+  "selectedRelationships": [
+    "success"
+  ],
+  "availableRelationships": [
+    "success"
+  ],
+  "backPressureObjectThreshold": 10000,
+  "backPressureDataSizeThreshold": "100 MB",
+  "flowFileExpiration": "0 sec",
+  "prioritizers": [],
+  "bends": [],
+  "loadBalanceStrategy": "DO_NOT_LOAD_BALANCE",
+  "loadBalanceCompression": "DO_NOT_COMPRESS",
+  "loadBalanceStatus": "LOAD_BALANCE_NOT_CONFIGURED"
+}

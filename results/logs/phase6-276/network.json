@@ -1,0 +1,15 @@
+{
+  "extraHosts": [
+    "services.swpc.noaa.gov:127.0.0.1"
+  ],
+  "network": [
+    "space-weather-net"
+  ],
+  "mounts": [
+    "/app",
+    "/ivy",
+    "/state"
+  ],
+  "services.swpc.noaa.gov": "127.0.0.1       services.swpc.noaa.gov",
+  "kafka": "172.18.0.2      kafka"
+}

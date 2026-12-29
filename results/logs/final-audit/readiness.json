@@ -1,0 +1,67 @@
+{
+  "utc": "2026-12-22T15:55:06Z",
+  "processors": 18,
+  "running": 13,
+  "enabledServices": [
+    "Kp Dedup Cache Server",
+    "Kp Dedup Cache Client"
+  ],
+  "queued": 0,
+  "exportMatches": {
+    "processors": true,
+    "connections": true,
+    "controllerServices": true
+  },
+  "receive": {
+    "eventId": 649827,
+    "eventTime": "12/22/2026 15:55:04.367 UTC",
+    "eventType": "RECEIVE",
+    "componentName": "01 - NOAA live every minute",
+    "flowFileUuid": "64523cd6-71bc-4b54-975b-2fb0059321b6",
+    "fileSize": "27.27 KB",
+    "transitUri": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+    "details": null,
+    "childUuids": [],
+    "attributes": {
+      "filename": "64523cd6-71bc-4b54-975b-2fb0059321b6",
+      "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+      "invokehttp.status.code": "200"
+    }
+  },
+  "spark": [
+    {
+      "name": "input",
+      "queryId": "54f97f4f-3067-4e22-b2b0-6d07e17f300f",
+      "runId": "6a425980-b622-40d3-9060-d4353e790307",
+      "rows": 0,
+      "start": {
+        "space-kp": {
+          "0": 284
+        }
+      },
+      "end": {
+        "space-kp": {
+          "0": 284
+        }
+      }
+    },
+    {
+      "name": "windows_5-minutes_5-minutes_10-minutes",
+      "queryId": "d89fb592-cfd4-4ecc-9719-e18d41b9ed25",
+      "runId": "7e9a61e9-c3f4-4803-8014-2bec412a3554",
+      "rows": 0,
+      "start": {
+        "space-kp": {
+          "0": 284
+        }
+      },
+      "end": {
+        "space-kp": {
+          "0": 284
+        }
+      }
+    }
+  ],
+  "exitCode": 0,
+  "endOffset": 284
+}

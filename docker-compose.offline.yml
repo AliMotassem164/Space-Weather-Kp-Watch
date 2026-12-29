@@ -1,0 +1,6 @@
+﻿services:
+  spark:
+    extra_hosts:
+      - "services.swpc.noaa.gov=127.0.0.1"
+    volumes:
+      - ./runtime/offline/${KP_OFFSET:?Set the offline starting offset}:/state

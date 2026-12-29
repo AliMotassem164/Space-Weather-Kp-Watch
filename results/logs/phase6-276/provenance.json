@@ -1,0 +1,56 @@
+[
+  {
+    "eventId": 612072,
+    "eventTime": "12/22/2026 15:33:01.824 UTC",
+    "eventType": "RECEIVE",
+    "componentName": "02 - NOAA fallback (manual)",
+    "flowFileUuid": "e1d8b975-03c4-4436-aa54-c22e3256dda9",
+    "transitUri": "file:/opt/nifi/nifi-current/state/space-weather-phase3/fallback/noaa_planetary_k_index_1m_latest.json",
+    "details": null
+  },
+  {
+    "eventId": 612021,
+    "eventTime": "12/22/2026 15:32:41.818 UTC",
+    "eventType": "RECEIVE",
+    "componentName": "02 - NOAA fallback (manual)",
+    "flowFileUuid": "c684be09-0e1f-4617-aeae-fa659a491784",
+    "transitUri": "file:/opt/nifi/nifi-current/state/space-weather-phase3/fallback/noaa_planetary_k_index_1m_latest.json",
+    "details": null
+  },
+  {
+    "eventId": 612063,
+    "eventTime": "12/22/2026 15:32:42.086 UTC",
+    "eventType": "SEND",
+    "componentName": "10 - Publish one JSON to space-kp",
+    "flowFileUuid": "ee7c7bc1-c3a2-4e03-b630-f05f8546ce8b",
+    "transitUri": "PLAINTEXT://kafka:19092/space-kp",
+    "details": "Sent 1 messages"
+  },
+  {
+    "eventId": 612062,
+    "eventTime": "12/22/2026 15:32:42.070 UTC",
+    "eventType": "SEND",
+    "componentName": "10 - Publish one JSON to space-kp",
+    "flowFileUuid": "62145289-48a7-4972-a7ed-7db0e9c2c78b",
+    "transitUri": "PLAINTEXT://kafka:19092/space-kp",
+    "details": "Sent 1 messages"
+  },
+  {
+    "eventId": 612061,
+    "eventTime": "12/22/2026 15:32:42.070 UTC",
+    "eventType": "SEND",
+    "componentName": "10 - Publish one JSON to space-kp",
+    "flowFileUuid": "4539ae83-0ba7-41c1-a8a0-7b021347b9f3",
+    "transitUri": "PLAINTEXT://kafka:19092/space-kp",
+    "details": "Sent 1 messages"
+  },
+  {
+    "eventId": 612060,
+    "eventTime": "12/22/2026 15:32:42.069 UTC",
+    "eventType": "SEND",
+    "componentName": "10 - Publish one JSON to space-kp",
+    "flowFileUuid": "eeb65765-eaba-4b37-8858-915c56d37c39",
+    "transitUri": "PLAINTEXT://kafka:19092/space-kp",
+    "details": "Sent 1 messages"
+  }
+]

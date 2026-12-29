@@ -1,0 +1,30 @@
+[
+  {
+    "query": "input",
+    "id": "54f97f4f-3067-4e22-b2b0-6d07e17f300f",
+    "runs": [
+      "39face12-b961-4bbf-b10a-cfe5c4bb8b6c",
+      "92d3d286-82ea-4fad-91fa-7cb4ba552989"
+    ],
+    "fromOffset": 276,
+    "throughExclusive": 284,
+    "rows": 6,
+    "batchId": 1,
+    "watermark": null,
+    "droppedWindowGroups": 0
+  },
+  {
+    "query": "windows_5-minutes_5-minutes_10-minutes",
+    "id": "d89fb592-cfd4-4ecc-9719-e18d41b9ed25",
+    "runs": [
+      "93a25d89-1acf-4705-aff2-3a9f6ffa9135",
+      "80288cb1-1014-4e01-9777-d84abd343459"
+    ],
+    "fromOffset": 276,
+    "throughExclusive": 284,
+    "rows": 6,
+    "batchId": 2,
+    "watermark": "2026-12-22T11:53:00.000Z",
+    "droppedWindowGroups": 5
+  }
+]

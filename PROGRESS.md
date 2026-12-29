@@ -1,0 +1,21 @@
+# Verified progress
+
+**22 December 2026 · 16 of 17 checklist items verified (94%, rounded).** All technical test requirements passed, including the combined restart. The classroom presentation and personal hand-in details remain open. See the [final audit](results/test_reports/final_audit.md). Earlier percentages are historical milestones.
+
+- [x] GREEN Phase 0 inspection. Read v1 README_PHASE2 and phase-5 guide. Checked docker ps -a, images, inspect nifi kafka, network ls, volume ls, info, compose version, spark-submit --version (kp2-version). Spark 4.3.0 Scala 2.13.18 Java 21.0.13. Copied compatible Ivy dependencies only. 6%.
+- [x] GREEN Phase 1 infrastructure. docker start kafka nifi, getent hosts kafka, TCP 19092, HTTPS 8443 (401 without login), docker stats --no-stream. See results/logs/resources.txt and NOAA snapshot noaa.json (358 objects). Initial broker startup refused connections until ready. 12%.
+- [x] GREEN Phase 2 Kafka. Existing space-kp retained with --create --if-not-exists. kafka/scripts/topic.ps1 produce then consume 272 returned one synthetic 2001 record. See results/logs/topic.txt, smoke.txt. Earlier offset 271 timed out, 260 returned historical JSON. 18%.
+- [x] GREEN Phase 3 NiFi. Reused 18 processors and 2 enabled services. Ran python scripts/flow.py deploy, scripts/live_test.py, scripts/capture.py, scripts/provenance.py and scripts/flow.py export. Two committed NOAA records at offsets 273 and 274. Restored Kp >= 4. GetFile replay matched 355 duplicates. See results/test_reports/phase3.md. 24% (4 of 17 checklist items).
+- [x] GREEN Phase 4 Spark. scripts/run_spark.ps1 -Once processed committed NOAA offsets 273 and 274. Continuous mode resumed at 276. Code in spark/, docker-compose.yml and scripts/. Four exit codes 0. 29% (5/17).
+- [x] GREEN Phase 5 Window aggregation (implemented with Phase 4). UTC tumbling and sliding windows, counts, averages, watermark and state recovery verified. python tests/verify_phase4.py passed. See results/test_reports/phase4.md. 35% (6/17).
+- [x] GREEN Phase 6 Fallback. python scripts/offline_demo.py used scripts/fallback.py and docker-compose.offline.yml. NOAA blocked, four committed sample messages, Spark exit 0, original live source restored. Isolated state for historical data. 41% (7/17).
+- [x] GREEN Test 1 Source. python tests/test_source.py. HTTP 200, 358 objects and 358 split children, zero queued. 9/17. See results/test_reports/test1.md.
+- [x] GREEN Test 2 Filter. python tests/test_filter.py. Two matches, two quiet and two invalid at Kp >= 4. 10/17. See results/test_reports/test2.md.
+- [x] GREEN Test 3 Kafka. python tests/test_kafka.py. Two committed JSON messages on space-kp at offsets 281 and 282 matched NiFi SEND UUIDs. 11/17. See results/test_reports/test3.md.
+- [x] GREEN Test 4 End-to-end. python tests/test_end_to_end.py verified 6 inputs, 2 quiet, 4 active, 6 replay duplicates, 1 invalid control and 3 correct aggregate rows. See results/test_reports/phase6.md. 47% (8/17).
+- [x] GREEN Test 5 Restart. Initial Spark recovery advanced from 276 to 284. The [combined NiFi and Spark restart](results/test_reports/combined_restart.md) verified persistence, live HTTP 200, duplicate suppression, uninterrupted Kafka service and production checkpoint recovery from 284 to 286. NiFi now uses only space-weather-net after repair of the host port binding.
+- [x] GREEN Test 6 Backpressure. python tests/test_backpressure.py. One-object queue full for over 22 seconds, both files processed, configuration restored. 13/17. See results/test_reports/test6.md.
+- [x] GREEN Screenshots. NiFi, Spark and all six test captures saved. See results/logs/university/test*/ and results/screenshots/. 14/17 (82%).
+- [x] GREEN Documentation. README.md and eight guides in docs/ cover architecture, processors, installation, operations, test evidence, troubleshooting, presentation and the cover checklist. 15/17.
+- [x] GREEN Final review. Compared the deployed group with kp2.json, validated both Compose files, ran Kafka describe and consumer, Spark -Once, python tests/verify_phase4.py and python tests/test_end_to_end.py. Results in results/logs/final-audit/ and results/test_reports/final_audit.md. 16/17.
+- [ ] YELLOW Final demonstration. Technical rehearsal and recovery checks passed. Classroom presentation and hand-in are pending.

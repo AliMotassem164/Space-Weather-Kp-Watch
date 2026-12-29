@@ -1,0 +1,32 @@
+[
+  {
+    "time_tag": "2024-05-13T00:00:00",
+    "kp_index": 3,
+    "estimated_kp": 3.67
+  },
+  {
+    "time_tag": "2024-05-13T00:01:00",
+    "kp_index": 4,
+    "estimated_kp": 4.0
+  },
+  {
+    "time_tag": "2024-05-13T00:02:00",
+    "kp_index": 6,
+    "estimated_kp": 6.33
+  },
+  {
+    "time_tag": "2024-05-13T00:03:00",
+    "kp_index": 0,
+    "estimated_kp": 0.0
+  },
+  {
+    "time_tag": "2024-05-13T00:04:00",
+    "kp_index": 10,
+    "estimated_kp": 5.0
+  },
+  {
+    "time_tag": "2024-05-13T00:05:00",
+    "kp_index": 5,
+    "estimated_kp": -1.0
+  }
+]

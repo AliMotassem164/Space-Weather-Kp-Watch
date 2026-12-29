@@ -1,0 +1,25 @@
+{
+  "start": 276,
+  "end": 276,
+  "records": 355,
+  "stats": {
+    "03 - One FlowFile per observation": 6,
+    "07 - Deduplicate by time_tag": 2132,
+    "GenerateFlowFile": 0,
+    "05 - Validate required fields and ranges": 2132,
+    "02 - NOAA fallback (manual)": 0,
+    "09 - Build standard three-field JSON": 2,
+    "Count - Quiet Kp < 4": 0,
+    "EvaluateJsonPath": 0,
+    "01 - NOAA live every minute": 0,
+    "04 - Extract three Kp fields": 2132,
+    "Count - Kafka published": 2,
+    "06 - Normalize timestamp to UTC": 2132,
+    "Count - Invalid field values": 0,
+    "Inspect - Kafka failures (stopped)": 0,
+    "Count - Duplicate observations": 2130,
+    "08 - Active Kp >= 4": 2,
+    "10 - Publish one JSON to space-kp": 2,
+    "Inspect - Processing failures (stopped)": 0
+  }
+}

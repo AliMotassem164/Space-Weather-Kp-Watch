@@ -1,0 +1,16 @@
+{
+  "eventId": 664179,
+  "eventTime": "12/22/2026 16:03:04.849 UTC",
+  "eventType": "RECEIVE",
+  "componentName": "01 - NOAA live every minute",
+  "flowFileUuid": "e2b871d4-c716-4332-a6af-83bf1cab13da",
+  "fileSize": "27.27 KB",
+  "transitUri": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+  "details": null,
+  "childUuids": [],
+  "attributes": {
+    "filename": "e2b871d4-c716-4332-a6af-83bf1cab13da",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+    "invokehttp.status.code": "200"
+  }
+}

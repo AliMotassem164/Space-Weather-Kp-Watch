@@ -1,0 +1,6 @@
+{
+  "utc": "2026-12-22T16:14:40.382262+00:00",
+  "topic": "Topic: space-kp\tTopicId: 1vgdPiqoRKq14ZXVp8UfHA\tPartitionCount: 1\tReplicationFactor: 1\tConfigs: \n\tTopic: space-kp\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1\tElr: \tLastKnownElr:",
+  "end": 286,
+  "start": "space-kp:0:0"
+}

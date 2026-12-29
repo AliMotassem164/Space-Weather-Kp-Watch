@@ -1,0 +1,30 @@
+{
+  "group": "8592723a-01a2-1000-4314-ec76557e740f",
+  "matchedExport": {
+    "processors": true,
+    "connections": true,
+    "controllerServices": true
+  },
+  "flowFileSHA256": "0e6039846df38f3dc3fc8d2112c0ca2a20dff63654493da551e61d82d0ec6634",
+  "autoResumeAndPaths": [
+    "nifi.flow.configuration.file=./conf/flow.xml.gz",
+    "nifi.flow.configuration.json.file=./conf/flow.json.gz",
+    "nifi.flowcontroller.autoResumeState=true",
+    "nifi.flowfile.repository.directory=./flowfile_repository",
+    "nifi.content.repository.directory.default=./content_repository"
+  ],
+  "cache": "110091\tstate/space-weather-phase3/cache",
+  "checkpoint": {
+    "input": {
+      "id": "54f97f4f-3067-4e22-b2b0-6d07e17f300f",
+      "batch": 1,
+      "end": 284
+    },
+    "windows_5-minutes_5-minutes_10-minutes": {
+      "id": "d89fb592-cfd4-4ecc-9719-e18d41b9ed25",
+      "batch": 2,
+      "end": 284
+    }
+  },
+  "stateHash": "fde77b72717b5c8aa3752b9dde218a27c1eef4ed365752509b05ddea16bf348b"
+}

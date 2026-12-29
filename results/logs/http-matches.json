@@ -1,0 +1,3224 @@
+[
+  {
+    "logged": "2026-12-22 12:00:51,026",
+    "time_tag": "2026-12-22T06:01:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,027",
+    "time_tag": "2026-12-22T06:02:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,027",
+    "time_tag": "2026-12-22T06:03:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,028",
+    "time_tag": "2026-12-22T06:04:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,028",
+    "time_tag": "2026-12-22T06:05:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,028",
+    "time_tag": "2026-12-22T06:06:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,029",
+    "time_tag": "2026-12-22T06:07:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,029",
+    "time_tag": "2026-12-22T06:08:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,030",
+    "time_tag": "2026-12-22T06:09:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,057",
+    "time_tag": "2026-12-22T06:10:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,058",
+    "time_tag": "2026-12-22T06:11:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,059",
+    "time_tag": "2026-12-22T06:12:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,061",
+    "time_tag": "2026-12-22T06:13:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,063",
+    "time_tag": "2026-12-22T06:14:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,064",
+    "time_tag": "2026-12-22T06:15:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,067",
+    "time_tag": "2026-12-22T06:16:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,068",
+    "time_tag": "2026-12-22T06:17:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,068",
+    "time_tag": "2026-12-22T06:18:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,069",
+    "time_tag": "2026-12-22T06:19:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,096",
+    "time_tag": "2026-12-22T06:20:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,097",
+    "time_tag": "2026-12-22T06:21:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,099",
+    "time_tag": "2026-12-22T06:22:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,100",
+    "time_tag": "2026-12-22T06:23:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,104",
+    "time_tag": "2026-12-22T06:24:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,104",
+    "time_tag": "2026-12-22T06:25:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,105",
+    "time_tag": "2026-12-22T06:26:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,106",
+    "time_tag": "2026-12-22T06:27:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,106",
+    "time_tag": "2026-12-22T06:28:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,107",
+    "time_tag": "2026-12-22T06:29:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,112",
+    "time_tag": "2026-12-22T06:30:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,112",
+    "time_tag": "2026-12-22T06:31:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,121",
+    "time_tag": "2026-12-22T06:32:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,125",
+    "time_tag": "2026-12-22T06:33:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,126",
+    "time_tag": "2026-12-22T06:34:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,126",
+    "time_tag": "2026-12-22T06:35:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,127",
+    "time_tag": "2026-12-22T06:36:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,127",
+    "time_tag": "2026-12-22T06:37:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,129",
+    "time_tag": "2026-12-22T06:38:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,129",
+    "time_tag": "2026-12-22T06:39:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,130",
+    "time_tag": "2026-12-22T06:40:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,152",
+    "time_tag": "2026-12-22T06:41:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,153",
+    "time_tag": "2026-12-22T06:42:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,154",
+    "time_tag": "2026-12-22T06:43:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,155",
+    "time_tag": "2026-12-22T06:44:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,155",
+    "time_tag": "2026-12-22T06:45:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,155",
+    "time_tag": "2026-12-22T06:46:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,156",
+    "time_tag": "2026-12-22T06:47:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,156",
+    "time_tag": "2026-12-22T06:48:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,157",
+    "time_tag": "2026-12-22T06:49:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,160",
+    "time_tag": "2026-12-22T06:50:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,161",
+    "time_tag": "2026-12-22T06:51:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,184",
+    "time_tag": "2026-12-22T06:52:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,185",
+    "time_tag": "2026-12-22T06:53:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,186",
+    "time_tag": "2026-12-22T06:54:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,187",
+    "time_tag": "2026-12-22T06:55:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,187",
+    "time_tag": "2026-12-22T06:56:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,211",
+    "time_tag": "2026-12-22T06:57:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,213",
+    "time_tag": "2026-12-22T06:58:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,214",
+    "time_tag": "2026-12-22T06:59:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,214",
+    "time_tag": "2026-12-22T07:00:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,215",
+    "time_tag": "2026-12-22T07:01:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,216",
+    "time_tag": "2026-12-22T07:02:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,219",
+    "time_tag": "2026-12-22T07:03:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,221",
+    "time_tag": "2026-12-22T07:04:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,223",
+    "time_tag": "2026-12-22T07:05:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,223",
+    "time_tag": "2026-12-22T07:06:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,224",
+    "time_tag": "2026-12-22T07:07:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,224",
+    "time_tag": "2026-12-22T07:08:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,225",
+    "time_tag": "2026-12-22T07:09:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,225",
+    "time_tag": "2026-12-22T07:10:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,228",
+    "time_tag": "2026-12-22T07:11:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,228",
+    "time_tag": "2026-12-22T07:12:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,229",
+    "time_tag": "2026-12-22T07:13:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,229",
+    "time_tag": "2026-12-22T07:14:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,241",
+    "time_tag": "2026-12-22T07:15:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,242",
+    "time_tag": "2026-12-22T07:16:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,243",
+    "time_tag": "2026-12-22T07:17:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,243",
+    "time_tag": "2026-12-22T07:18:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,244",
+    "time_tag": "2026-12-22T07:19:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,246",
+    "time_tag": "2026-12-22T07:20:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,247",
+    "time_tag": "2026-12-22T07:21:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,248",
+    "time_tag": "2026-12-22T07:22:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,274",
+    "time_tag": "2026-12-22T07:23:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,274",
+    "time_tag": "2026-12-22T07:24:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,275",
+    "time_tag": "2026-12-22T07:25:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,275",
+    "time_tag": "2026-12-22T07:26:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,276",
+    "time_tag": "2026-12-22T07:27:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,276",
+    "time_tag": "2026-12-22T07:28:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,277",
+    "time_tag": "2026-12-22T07:29:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,277",
+    "time_tag": "2026-12-22T07:30:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,277",
+    "time_tag": "2026-12-22T07:31:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,278",
+    "time_tag": "2026-12-22T07:32:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,280",
+    "time_tag": "2026-12-22T07:33:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,281",
+    "time_tag": "2026-12-22T07:34:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,282",
+    "time_tag": "2026-12-22T07:35:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,294",
+    "time_tag": "2026-12-22T07:36:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,295",
+    "time_tag": "2026-12-22T07:37:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,295",
+    "time_tag": "2026-12-22T07:38:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,295",
+    "time_tag": "2026-12-22T07:39:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,296",
+    "time_tag": "2026-12-22T07:40:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,296",
+    "time_tag": "2026-12-22T07:41:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,297",
+    "time_tag": "2026-12-22T07:42:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,319",
+    "time_tag": "2026-12-22T07:43:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,321",
+    "time_tag": "2026-12-22T07:44:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,321",
+    "time_tag": "2026-12-22T07:45:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,321",
+    "time_tag": "2026-12-22T07:46:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,322",
+    "time_tag": "2026-12-22T07:47:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,326",
+    "time_tag": "2026-12-22T07:48:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,326",
+    "time_tag": "2026-12-22T07:49:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,327",
+    "time_tag": "2026-12-22T07:50:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,327",
+    "time_tag": "2026-12-22T07:51:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,329",
+    "time_tag": "2026-12-22T07:52:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,364",
+    "time_tag": "2026-12-22T07:53:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,366",
+    "time_tag": "2026-12-22T07:54:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,367",
+    "time_tag": "2026-12-22T07:55:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,368",
+    "time_tag": "2026-12-22T07:56:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,372",
+    "time_tag": "2026-12-22T07:57:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,372",
+    "time_tag": "2026-12-22T07:58:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,373",
+    "time_tag": "2026-12-22T07:59:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,374",
+    "time_tag": "2026-12-22T08:00:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,374",
+    "time_tag": "2026-12-22T08:01:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,375",
+    "time_tag": "2026-12-22T08:02:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,386",
+    "time_tag": "2026-12-22T08:03:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,387",
+    "time_tag": "2026-12-22T08:04:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,388",
+    "time_tag": "2026-12-22T08:05:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,388",
+    "time_tag": "2026-12-22T08:06:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,389",
+    "time_tag": "2026-12-22T08:07:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,411",
+    "time_tag": "2026-12-22T08:08:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,412",
+    "time_tag": "2026-12-22T08:09:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,412",
+    "time_tag": "2026-12-22T08:10:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,413",
+    "time_tag": "2026-12-22T08:11:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,414",
+    "time_tag": "2026-12-22T08:12:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,414",
+    "time_tag": "2026-12-22T08:13:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,414",
+    "time_tag": "2026-12-22T08:14:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,415",
+    "time_tag": "2026-12-22T08:15:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,415",
+    "time_tag": "2026-12-22T08:16:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,416",
+    "time_tag": "2026-12-22T08:17:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,416",
+    "time_tag": "2026-12-22T08:18:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,439",
+    "time_tag": "2026-12-22T08:19:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,439",
+    "time_tag": "2026-12-22T08:20:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,440",
+    "time_tag": "2026-12-22T08:21:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,440",
+    "time_tag": "2026-12-22T08:22:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,440",
+    "time_tag": "2026-12-22T08:23:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,441",
+    "time_tag": "2026-12-22T08:24:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,441",
+    "time_tag": "2026-12-22T08:25:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,442",
+    "time_tag": "2026-12-22T08:26:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,442",
+    "time_tag": "2026-12-22T08:27:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,442",
+    "time_tag": "2026-12-22T08:28:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,443",
+    "time_tag": "2026-12-22T08:29:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,443",
+    "time_tag": "2026-12-22T08:30:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,444",
+    "time_tag": "2026-12-22T08:31:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,444",
+    "time_tag": "2026-12-22T08:32:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,444",
+    "time_tag": "2026-12-22T08:33:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,445",
+    "time_tag": "2026-12-22T08:34:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,445",
+    "time_tag": "2026-12-22T08:35:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,469",
+    "time_tag": "2026-12-22T08:36:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,471",
+    "time_tag": "2026-12-22T08:37:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,472",
+    "time_tag": "2026-12-22T08:38:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,472",
+    "time_tag": "2026-12-22T08:39:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,473",
+    "time_tag": "2026-12-22T08:40:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,473",
+    "time_tag": "2026-12-22T08:41:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,474",
+    "time_tag": "2026-12-22T08:42:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,474",
+    "time_tag": "2026-12-22T08:43:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,474",
+    "time_tag": "2026-12-22T08:44:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,474",
+    "time_tag": "2026-12-22T08:45:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,475",
+    "time_tag": "2026-12-22T08:46:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,475",
+    "time_tag": "2026-12-22T08:47:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,475",
+    "time_tag": "2026-12-22T08:48:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,475",
+    "time_tag": "2026-12-22T08:49:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,476",
+    "time_tag": "2026-12-22T08:50:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,476",
+    "time_tag": "2026-12-22T08:51:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,497",
+    "time_tag": "2026-12-22T08:52:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,498",
+    "time_tag": "2026-12-22T08:53:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,498",
+    "time_tag": "2026-12-22T08:54:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,499",
+    "time_tag": "2026-12-22T08:55:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,499",
+    "time_tag": "2026-12-22T08:56:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,500",
+    "time_tag": "2026-12-22T08:57:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,501",
+    "time_tag": "2026-12-22T08:58:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,503",
+    "time_tag": "2026-12-22T08:59:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,504",
+    "time_tag": "2026-12-22T09:00:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,504",
+    "time_tag": "2026-12-22T09:01:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,505",
+    "time_tag": "2026-12-22T09:02:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,505",
+    "time_tag": "2026-12-22T09:03:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,506",
+    "time_tag": "2026-12-22T09:04:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,506",
+    "time_tag": "2026-12-22T09:05:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,506",
+    "time_tag": "2026-12-22T09:06:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,507",
+    "time_tag": "2026-12-22T09:07:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,507",
+    "time_tag": "2026-12-22T09:08:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,509",
+    "time_tag": "2026-12-22T09:09:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,510",
+    "time_tag": "2026-12-22T09:10:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,511",
+    "time_tag": "2026-12-22T09:11:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,511",
+    "time_tag": "2026-12-22T09:12:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,512",
+    "time_tag": "2026-12-22T09:13:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,512",
+    "time_tag": "2026-12-22T09:14:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,525",
+    "time_tag": "2026-12-22T09:15:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,525",
+    "time_tag": "2026-12-22T09:16:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,526",
+    "time_tag": "2026-12-22T09:17:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,526",
+    "time_tag": "2026-12-22T09:18:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,526",
+    "time_tag": "2026-12-22T09:19:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,527",
+    "time_tag": "2026-12-22T09:20:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,527",
+    "time_tag": "2026-12-22T09:21:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,528",
+    "time_tag": "2026-12-22T09:22:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,528",
+    "time_tag": "2026-12-22T09:23:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,528",
+    "time_tag": "2026-12-22T09:24:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,529",
+    "time_tag": "2026-12-22T09:25:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,529",
+    "time_tag": "2026-12-22T09:26:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,529",
+    "time_tag": "2026-12-22T09:27:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,530",
+    "time_tag": "2026-12-22T09:28:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,530",
+    "time_tag": "2026-12-22T09:29:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,530",
+    "time_tag": "2026-12-22T09:30:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,531",
+    "time_tag": "2026-12-22T09:31:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,531",
+    "time_tag": "2026-12-22T09:32:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,531",
+    "time_tag": "2026-12-22T09:33:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,532",
+    "time_tag": "2026-12-22T09:34:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,555",
+    "time_tag": "2026-12-22T09:35:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,555",
+    "time_tag": "2026-12-22T09:36:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,556",
+    "time_tag": "2026-12-22T09:37:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,556",
+    "time_tag": "2026-12-22T09:38:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,557",
+    "time_tag": "2026-12-22T09:39:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,557",
+    "time_tag": "2026-12-22T09:40:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,558",
+    "time_tag": "2026-12-22T09:41:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,558",
+    "time_tag": "2026-12-22T09:42:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,558",
+    "time_tag": "2026-12-22T09:43:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,559",
+    "time_tag": "2026-12-22T09:44:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,559",
+    "time_tag": "2026-12-22T09:45:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,560",
+    "time_tag": "2026-12-22T09:46:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,560",
+    "time_tag": "2026-12-22T09:47:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,560",
+    "time_tag": "2026-12-22T09:48:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,561",
+    "time_tag": "2026-12-22T09:49:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,561",
+    "time_tag": "2026-12-22T09:50:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,561",
+    "time_tag": "2026-12-22T09:51:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,562",
+    "time_tag": "2026-12-22T09:52:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,562",
+    "time_tag": "2026-12-22T09:53:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,584",
+    "time_tag": "2026-12-22T09:54:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,584",
+    "time_tag": "2026-12-22T09:55:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,585",
+    "time_tag": "2026-12-22T09:56:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,585",
+    "time_tag": "2026-12-22T09:57:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,586",
+    "time_tag": "2026-12-22T09:58:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,586",
+    "time_tag": "2026-12-22T09:59:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,587",
+    "time_tag": "2026-12-22T10:00:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,587",
+    "time_tag": "2026-12-22T10:01:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,588",
+    "time_tag": "2026-12-22T10:02:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,588",
+    "time_tag": "2026-12-22T10:03:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,588",
+    "time_tag": "2026-12-22T10:04:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,589",
+    "time_tag": "2026-12-22T10:05:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,589",
+    "time_tag": "2026-12-22T10:06:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,589",
+    "time_tag": "2026-12-22T10:07:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,590",
+    "time_tag": "2026-12-22T10:08:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,590",
+    "time_tag": "2026-12-22T10:09:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,590",
+    "time_tag": "2026-12-22T10:10:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,591",
+    "time_tag": "2026-12-22T10:11:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,591",
+    "time_tag": "2026-12-22T10:12:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,591",
+    "time_tag": "2026-12-22T10:13:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,592",
+    "time_tag": "2026-12-22T10:14:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,592",
+    "time_tag": "2026-12-22T10:15:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,604",
+    "time_tag": "2026-12-22T10:16:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,605",
+    "time_tag": "2026-12-22T10:17:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,605",
+    "time_tag": "2026-12-22T10:18:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,606",
+    "time_tag": "2026-12-22T10:19:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,606",
+    "time_tag": "2026-12-22T10:20:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,607",
+    "time_tag": "2026-12-22T10:21:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,607",
+    "time_tag": "2026-12-22T10:22:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,609",
+    "time_tag": "2026-12-22T10:23:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,611",
+    "time_tag": "2026-12-22T10:24:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,611",
+    "time_tag": "2026-12-22T10:25:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,612",
+    "time_tag": "2026-12-22T10:26:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,613",
+    "time_tag": "2026-12-22T10:27:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,613",
+    "time_tag": "2026-12-22T10:28:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,614",
+    "time_tag": "2026-12-22T10:29:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,614",
+    "time_tag": "2026-12-22T10:30:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,615",
+    "time_tag": "2026-12-22T10:31:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,615",
+    "time_tag": "2026-12-22T10:32:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,615",
+    "time_tag": "2026-12-22T10:33:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,617",
+    "time_tag": "2026-12-22T10:34:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,619",
+    "time_tag": "2026-12-22T10:35:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,622",
+    "time_tag": "2026-12-22T10:36:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,623",
+    "time_tag": "2026-12-22T10:37:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,624",
+    "time_tag": "2026-12-22T10:38:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,624",
+    "time_tag": "2026-12-22T10:39:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,624",
+    "time_tag": "2026-12-22T10:40:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,625",
+    "time_tag": "2026-12-22T10:41:00Z",
+    "kp_index": "1",
+    "estimated_kp": "1.0",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,637",
+    "time_tag": "2026-12-22T10:42:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,638",
+    "time_tag": "2026-12-22T10:43:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,639",
+    "time_tag": "2026-12-22T10:44:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,639",
+    "time_tag": "2026-12-22T10:45:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,640",
+    "time_tag": "2026-12-22T10:46:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,641",
+    "time_tag": "2026-12-22T10:47:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,643",
+    "time_tag": "2026-12-22T10:48:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,644",
+    "time_tag": "2026-12-22T10:49:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,645",
+    "time_tag": "2026-12-22T10:50:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,646",
+    "time_tag": "2026-12-22T10:51:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,646",
+    "time_tag": "2026-12-22T10:52:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,646",
+    "time_tag": "2026-12-22T10:53:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,647",
+    "time_tag": "2026-12-22T10:54:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,647",
+    "time_tag": "2026-12-22T10:55:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,647",
+    "time_tag": "2026-12-22T10:56:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,647",
+    "time_tag": "2026-12-22T10:57:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,648",
+    "time_tag": "2026-12-22T10:58:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,648",
+    "time_tag": "2026-12-22T10:59:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,661",
+    "time_tag": "2026-12-22T11:00:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,662",
+    "time_tag": "2026-12-22T11:01:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,662",
+    "time_tag": "2026-12-22T11:02:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,663",
+    "time_tag": "2026-12-22T11:03:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,663",
+    "time_tag": "2026-12-22T11:04:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,664",
+    "time_tag": "2026-12-22T11:05:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,664",
+    "time_tag": "2026-12-22T11:06:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,664",
+    "time_tag": "2026-12-22T11:07:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,665",
+    "time_tag": "2026-12-22T11:08:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,665",
+    "time_tag": "2026-12-22T11:09:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,665",
+    "time_tag": "2026-12-22T11:10:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,666",
+    "time_tag": "2026-12-22T11:11:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,666",
+    "time_tag": "2026-12-22T11:12:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,667",
+    "time_tag": "2026-12-22T11:13:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,667",
+    "time_tag": "2026-12-22T11:14:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,668",
+    "time_tag": "2026-12-22T11:15:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,691",
+    "time_tag": "2026-12-22T11:16:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,692",
+    "time_tag": "2026-12-22T11:17:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,693",
+    "time_tag": "2026-12-22T11:18:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,693",
+    "time_tag": "2026-12-22T11:19:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,694",
+    "time_tag": "2026-12-22T11:20:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,694",
+    "time_tag": "2026-12-22T11:21:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,695",
+    "time_tag": "2026-12-22T11:22:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,695",
+    "time_tag": "2026-12-22T11:23:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,696",
+    "time_tag": "2026-12-22T11:24:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,696",
+    "time_tag": "2026-12-22T11:25:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,696",
+    "time_tag": "2026-12-22T11:26:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,697",
+    "time_tag": "2026-12-22T11:27:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,697",
+    "time_tag": "2026-12-22T11:28:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,698",
+    "time_tag": "2026-12-22T11:29:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,698",
+    "time_tag": "2026-12-22T11:30:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,699",
+    "time_tag": "2026-12-22T11:31:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,699",
+    "time_tag": "2026-12-22T11:32:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,700",
+    "time_tag": "2026-12-22T11:33:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,700",
+    "time_tag": "2026-12-22T11:34:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,701",
+    "time_tag": "2026-12-22T11:35:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,702",
+    "time_tag": "2026-12-22T11:36:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,714",
+    "time_tag": "2026-12-22T11:37:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,715",
+    "time_tag": "2026-12-22T11:38:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,719",
+    "time_tag": "2026-12-22T11:39:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,721",
+    "time_tag": "2026-12-22T11:40:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,723",
+    "time_tag": "2026-12-22T11:41:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,723",
+    "time_tag": "2026-12-22T11:42:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,724",
+    "time_tag": "2026-12-22T11:43:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,724",
+    "time_tag": "2026-12-22T11:44:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,725",
+    "time_tag": "2026-12-22T11:45:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,726",
+    "time_tag": "2026-12-22T11:46:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,726",
+    "time_tag": "2026-12-22T11:47:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,727",
+    "time_tag": "2026-12-22T11:48:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,727",
+    "time_tag": "2026-12-22T11:49:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,739",
+    "time_tag": "2026-12-22T11:50:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,740",
+    "time_tag": "2026-12-22T11:51:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,742",
+    "time_tag": "2026-12-22T11:52:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,743",
+    "time_tag": "2026-12-22T11:53:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,743",
+    "time_tag": "2026-12-22T11:54:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,744",
+    "time_tag": "2026-12-22T11:55:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,745",
+    "time_tag": "2026-12-22T11:56:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.33",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,745",
+    "time_tag": "2026-12-22T11:57:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  },
+  {
+    "logged": "2026-12-22 12:00:51,752",
+    "time_tag": "2026-12-22T11:58:00Z",
+    "kp_index": "1",
+    "estimated_kp": "0.67",
+    "fragment.count": "358",
+    "invokehttp.status.code": "200",
+    "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "at": "2026-12-22 15:39:55,573",
+    "route": "Count - Invalid field values",
+    "time_tag": "2024-05-13T00:04:00",
+    "kp_index": "10",
+    "estimated_kp": "5.0",
+    "fragment.identifier": "b7161582-507f-4949-a8f0-f70a162c250a",
+    "uuid": "ae96d01c-1ded-448e-829c-199583160d6b"
+  },
+  {
+    "at": "2026-12-22 15:39:55,573",
+    "route": "Count - Invalid field values",
+    "time_tag": "2024-05-13T00:05:00",
+    "kp_index": "5",
+    "estimated_kp": "-1.0",
+    "fragment.identifier": "b7161582-507f-4949-a8f0-f70a162c250a",
+    "uuid": "98d595ba-9cd2-42ad-86a2-d551ec4b7d40"
+  },
+  {
+    "at": "2026-12-22 15:39:55,631",
+    "route": "Count - Quiet Kp < 4",
+    "time_tag": "2024-05-13T00:00:00Z",
+    "kp_index": "3",
+    "estimated_kp": "3.67",
+    "fragment.identifier": "b7161582-507f-4949-a8f0-f70a162c250a",
+    "uuid": "cb681a97-be9d-4d05-86a8-775ea40e816a"
+  },
+  {
+    "at": "2026-12-22 15:39:55,631",
+    "route": "Count - Quiet Kp < 4",
+    "time_tag": "2024-05-13T00:03:00Z",
+    "kp_index": "0",
+    "estimated_kp": "0.0",
+    "fragment.identifier": "b7161582-507f-4949-a8f0-f70a162c250a",
+    "uuid": "ecc67f8e-d9f2-4bb3-a2db-d1491ae1d678"
+  },
+  {
+    "at": "2026-12-22 15:39:55,684",
+    "route": "Count - Kafka published",
+    "time_tag": "2024-05-13T00:01:00Z",
+    "kp_index": "4",
+    "estimated_kp": "4.0",
+    "fragment.identifier": "b7161582-507f-4949-a8f0-f70a162c250a",
+    "uuid": "c25d1449-d1e4-497b-a443-5514f77a61cf"
+  },
+  {
+    "at": "2026-12-22 15:39:55,684",
+    "route": "Count - Kafka published",
+    "time_tag": "2024-05-13T00:02:00Z",
+    "kp_index": "6",
+    "estimated_kp": "6.33",
+    "fragment.identifier": "b7161582-507f-4949-a8f0-f70a162c250a",
+    "uuid": "3f618d02-736d-4c08-8686-1ea7c12e3129"
+  }
+]

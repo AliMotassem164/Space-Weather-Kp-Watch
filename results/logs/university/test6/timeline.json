@@ -1,0 +1,90 @@
+[
+  {
+    "at": "2026-12-22T15:43:41.253282+00:00",
+    "label": "before",
+    "queued": 0,
+    "percent": 0,
+    "fileWaiting": false,
+    "limit": 10000,
+    "getFile": "STOPPED",
+    "split": "RUNNING",
+    "noaa": "RUNNING"
+  },
+  {
+    "at": "2026-12-22T15:43:54.370203+00:00",
+    "label": "full",
+    "queued": 1,
+    "percent": 100,
+    "fileWaiting": true,
+    "limit": 1,
+    "getFile": "RUNNING",
+    "split": "STOPPED",
+    "noaa": "RUNNING"
+  },
+  {
+    "at": "2026-12-22T15:44:04.276888+00:00",
+    "label": "held",
+    "queued": 1,
+    "percent": 100,
+    "fileWaiting": true,
+    "limit": 1,
+    "getFile": "RUNNING",
+    "split": "STOPPED",
+    "noaa": "RUNNING"
+  },
+  {
+    "at": "2026-12-22T15:44:08.595365+00:00",
+    "label": "held",
+    "queued": 1,
+    "percent": 100,
+    "fileWaiting": true,
+    "limit": 1,
+    "getFile": "RUNNING",
+    "split": "STOPPED",
+    "noaa": "RUNNING"
+  },
+  {
+    "at": "2026-12-22T15:44:12.863967+00:00",
+    "label": "held",
+    "queued": 1,
+    "percent": 100,
+    "fileWaiting": true,
+    "limit": 1,
+    "getFile": "RUNNING",
+    "split": "STOPPED",
+    "noaa": "RUNNING"
+  },
+  {
+    "at": "2026-12-22T15:44:17.154605+00:00",
+    "label": "held",
+    "queued": 1,
+    "percent": 100,
+    "fileWaiting": true,
+    "limit": 1,
+    "getFile": "RUNNING",
+    "split": "STOPPED",
+    "noaa": "RUNNING"
+  },
+  {
+    "at": "2026-12-22T15:44:29.423102+00:00",
+    "label": "drained",
+    "queued": 0,
+    "percent": 0,
+    "fileWaiting": false,
+    "limit": 1,
+    "getFile": "RUNNING",
+    "split": "RUNNING",
+    "noaa": "RUNNING"
+  },
+  {
+    "at": "2026-12-22T15:44:30.521341+00:00",
+    "label": "restored",
+    "queued": 0,
+    "percent": 0,
+    "fileWaiting": false,
+    "limit": 10000,
+    "getFile": "STOPPED",
+    "split": "RUNNING",
+    "noaa": "RUNNING"
+  }
+]

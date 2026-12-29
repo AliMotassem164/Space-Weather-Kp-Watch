@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Kp Dedup Cache Server",
+    "id": "85929e2d-01a2-1000-ad2f-77b9b6977a71",
+    "state": "ENABLED",
+    "validation": "VALID",
+    "properties": {
+      "Port": "4557",
+      "Maximum Cache Entries": "10000",
+      "Eviction Strategy": "Least Recently Used",
+      "Persistence Directory": "/opt/nifi/nifi-current/state/space-weather-phase3/cache",
+      "SSL Context Service": null,
+      "maximum-read-size": "1 MB"
+    }
+  },
+  {
+    "name": "Kp Dedup Cache Client",
+    "id": "8592a43d-01a2-1000-7acb-d865ff84ab9a",
+    "state": "ENABLED",
+    "validation": "VALID",
+    "properties": {
+      "Server Hostname": "localhost",
+      "Server Port": "4557",
+      "SSL Context Service": null,
+      "Communications Timeout": "30 secs"
+    }
+  }
+]

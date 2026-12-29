@@ -1,0 +1,12 @@
+{
+  "input": {
+    "id": "54f97f4f-3067-4e22-b2b0-6d07e17f300f",
+    "batch": 1,
+    "end": 284
+  },
+  "windows_5-minutes_5-minutes_10-minutes": {
+    "id": "d89fb592-cfd4-4ecc-9719-e18d41b9ed25",
+    "batch": 2,
+    "end": 284
+  }
+}

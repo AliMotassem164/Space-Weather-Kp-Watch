@@ -1,0 +1,13 @@
+[
+  {
+    "eventId": 554485,
+    "eventTime": "12/22/2026 12:10:50.111 UTC",
+    "eventType": "RECEIVE",
+    "componentId": "8592bbea-01a2-1000-e0c9-2557e304b97c",
+    "componentName": "02 - NOAA fallback (manual)",
+    "flowFileUuid": "f159abda-6891-4130-a6b9-e253a0c25a0f",
+    "fileSize": "39.35 KB",
+    "transitUri": "file:/opt/nifi/nifi-current/state/space-weather-phase3/fallback/noaa_planetary_k_index_1m_latest.json",
+    "details": null
+  }
+]

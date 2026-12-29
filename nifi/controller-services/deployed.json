@@ -1,0 +1,67 @@
+[
+  {
+    "identifier": "b84394a8-7547-3302-ac28-fccfca3d0d4b",
+    "instanceIdentifier": "85929e2d-01a2-1000-ad2f-77b9b6977a71",
+    "name": "Kp Dedup Cache Server",
+    "comments": "",
+    "type": "org.apache.nifi.distributed.cache.server.map.DistributedMapCacheServer",
+    "bundle": {
+      "group": "org.apache.nifi",
+      "artifact": "nifi-distributed-cache-services-nar",
+      "version": "1.28.1"
+    },
+    "properties": {
+      "Eviction Strategy": "Least Recently Used",
+      "Persistence Directory": "/opt/nifi/nifi-current/state/space-weather-phase3/cache",
+      "maximum-read-size": "1 MB",
+      "Port": "4557",
+      "Maximum Cache Entries": "10000"
+    },
+    "propertyDescriptors": {},
+    "controllerServiceApis": [],
+    "scheduledState": "ENABLED",
+    "bulletinLevel": "WARN",
+    "componentType": "CONTROLLER_SERVICE",
+    "groupIdentifier": "24329829-336b-30ea-bd99-9d8833f38d01"
+  },
+  {
+    "identifier": "c108335e-0a42-3de7-98b2-880ae9b50e74",
+    "instanceIdentifier": "8592a43d-01a2-1000-7acb-d865ff84ab9a",
+    "name": "Kp Dedup Cache Client",
+    "comments": "",
+    "type": "org.apache.nifi.distributed.cache.client.DistributedMapCacheClientService",
+    "bundle": {
+      "group": "org.apache.nifi",
+      "artifact": "nifi-distributed-cache-services-nar",
+      "version": "1.28.1"
+    },
+    "properties": {
+      "Server Port": "4557",
+      "Server Hostname": "localhost",
+      "Communications Timeout": "30 secs"
+    },
+    "propertyDescriptors": {},
+    "controllerServiceApis": [
+      {
+        "type": "org.apache.nifi.distributed.cache.client.AtomicDistributedMapCacheClient",
+        "bundle": {
+          "group": "org.apache.nifi",
+          "artifact": "nifi-standard-services-api-nar",
+          "version": "1.28.1"
+        }
+      },
+      {
+        "type": "org.apache.nifi.distributed.cache.client.DistributedMapCacheClient",
+        "bundle": {
+          "group": "org.apache.nifi",
+          "artifact": "nifi-standard-services-api-nar",
+          "version": "1.28.1"
+        }
+      }
+    ],
+    "scheduledState": "ENABLED",
+    "bulletinLevel": "WARN",
+    "componentType": "CONTROLLER_SERVICE",
+    "groupIdentifier": "24329829-336b-30ea-bd99-9d8833f38d01"
+  }
+]

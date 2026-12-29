@@ -1,0 +1,2 @@
+﻿# PySpark 4.3.0 ships with the existing Apache Spark image.
+# Kafka support comes from spark-submit --packages, not pip.

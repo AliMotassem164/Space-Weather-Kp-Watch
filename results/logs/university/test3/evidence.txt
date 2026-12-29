@@ -1,0 +1,48 @@
+Topic: space-kp	TopicId: 1vgdPiqoRKq14ZXVp8UfHA	PartitionCount: 1	ReplicationFactor: 1	Configs: 
+	Topic: space-kp	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+
+Offset:281	kp-v2	{"time_tag":"2024-05-13T00:01:00Z","kp_index":4,"estimated_kp":4.0}
+Offset:282	kp-v2	{"time_tag":"2024-05-13T00:02:00Z","kp_index":6,"estimated_kp":6.33}
+
+[
+  {
+    "eventId": 622904,
+    "eventTime": "12/22/2026 15:39:55.679 UTC",
+    "eventType": "SEND",
+    "componentName": "10 - Publish one JSON to space-kp",
+    "flowFileUuid": "3f618d02-736d-4c08-8686-1ea7c12e3129",
+    "fileSize": "68 bytes",
+    "transitUri": "PLAINTEXT://kafka:19092/space-kp",
+    "details": "Sent 1 messages",
+    "childUuids": [],
+    "attributes": {
+      "estimated_kp": "6.33",
+      "filename": "noaa_planetary_k_index_1m_latest.json",
+      "fragment.count": "6",
+      "fragment.identifier": "b7161582-507f-4949-a8f0-f70a162c250a",
+      "kp_index": "6",
+      "segment.original.filename": "noaa_planetary_k_index_1m_latest.json",
+      "time_tag": "2024-05-13T00:02:00Z"
+    }
+  },
+  {
+    "eventId": 622903,
+    "eventTime": "12/22/2026 15:39:55.679 UTC",
+    "eventType": "SEND",
+    "componentName": "10 - Publish one JSON to space-kp",
+    "flowFileUuid": "c25d1449-d1e4-497b-a443-5514f77a61cf",
+    "fileSize": "67 bytes",
+    "transitUri": "PLAINTEXT://kafka:19092/space-kp",
+    "details": "Sent 1 messages",
+    "childUuids": [],
+    "attributes": {
+      "estimated_kp": "4.0",
+      "filename": "noaa_planetary_k_index_1m_latest.json",
+      "fragment.count": "6",
+      "fragment.identifier": "b7161582-507f-4949-a8f0-f70a162c250a",
+      "kp_index": "4",
+      "segment.original.filename": "noaa_planetary_k_index_1m_latest.json",
+      "time_tag": "2024-05-13T00:01:00Z"
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "topic": "space-kp",
+  "partition": 0,
+  "start": 273,
+  "endBeforeConsumer": 276,
+  "matched": 2,
+  "matches": [
+    {
+      "offset": "Offset:273",
+      "message": {
+        "time_tag": "2026-12-22T12:02:00Z",
+        "kp_index": 0,
+        "estimated_kp": 0.0
+      },
+      "noaa": {
+        "time_tag": "2026-12-22T12:02:00",
+        "kp_index": 0,
+        "estimated_kp": 0.0,
+        "kp": "0Z"
+      }
+    },
+    {
+      "offset": "Offset:274",
+      "message": {
+        "time_tag": "2026-12-22T12:03:00Z",
+        "kp_index": 0,
+        "estimated_kp": 0.0
+      },
+      "noaa": {
+        "time_tag": "2026-12-22T12:03:00",
+        "kp_index": 0,
+        "estimated_kp": 0.0,
+        "kp": "0Z"
+      }
+    }
+  ]
+}

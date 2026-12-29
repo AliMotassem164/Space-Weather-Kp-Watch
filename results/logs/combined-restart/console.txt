@@ -1,0 +1,15 @@
+Started input | id=54f97f4f-3067-4e22-b2b0-6d07e17f300f run=1392040d-51e7-41f8-9e10-a11a0c9ce98a
+Parsed Kafka readings | batch 2 | UTC
++---------+------+----------+-------------------+--------+------------+
+|partition|offset|source_key|event_time         |kp_index|estimated_kp|
++---------+------+----------+-------------------+--------+------------+
+|0        |284   |kp-v2     |2024-05-17 00:00:00|4       |4.33        |
++---------+------+----------+-------------------+--------+------------+
+Committed query input | id=54f97f4f-3067-4e22-b2b0-6d07e17f300f run=1392040d-51e7-41f8-9e10-a11a0c9ce98a
+Started windows_5-minutes_5-minutes_10-minutes | id=d89fb592-cfd4-4ecc-9719-e18d41b9ed25 run=a92be1b9-93de-4e2f-b4bc-2b7cde16c0f3
+Batch: 3
++---------+-------+--------+--------+----------------+
+|start_utc|end_utc|kp_index|readings|avg_estimated_kp|
++---------+-------+--------+--------+----------------+
++---------+-------+--------+--------+----------------+
+Committed query windows_5-minutes_5-minutes_10-minutes | id=d89fb592-cfd4-4ecc-9719-e18d41b9ed25 run=a92be1b9-93de-4e2f-b4bc-2b7cde16c0f3

@@ -1,0 +1,46 @@
+[
+  {
+    "eventId": 552704,
+    "eventTime": "12/22/2026 12:09:17.625 UTC",
+    "eventType": "ATTRIBUTES_MODIFIED",
+    "componentId": "8592c220-01a2-1000-9e5c-2c8a05c89829",
+    "componentName": "10 - Publish one JSON to space-kp",
+    "flowFileUuid": "0bac7c43-1779-4956-a4c3-7bdab3ddf922",
+    "fileSize": "67 bytes",
+    "transitUri": null,
+    "details": null
+  },
+  {
+    "eventId": 552703,
+    "eventTime": "12/22/2026 12:09:17.625 UTC",
+    "eventType": "ATTRIBUTES_MODIFIED",
+    "componentId": "8592c220-01a2-1000-9e5c-2c8a05c89829",
+    "componentName": "10 - Publish one JSON to space-kp",
+    "flowFileUuid": "4868aef1-83c5-4e3a-be8f-c20412d81cc9",
+    "fileSize": "67 bytes",
+    "transitUri": null,
+    "details": null
+  },
+  {
+    "eventId": 552702,
+    "eventTime": "12/22/2026 12:09:17.624 UTC",
+    "eventType": "SEND",
+    "componentId": "8592c220-01a2-1000-9e5c-2c8a05c89829",
+    "componentName": "10 - Publish one JSON to space-kp",
+    "flowFileUuid": "0bac7c43-1779-4956-a4c3-7bdab3ddf922",
+    "fileSize": "67 bytes",
+    "transitUri": "PLAINTEXT://kafka:19092/space-kp",
+    "details": "Sent 1 messages"
+  },
+  {
+    "eventId": 552701,
+    "eventTime": "12/22/2026 12:09:17.623 UTC",
+    "eventType": "SEND",
+    "componentId": "8592c220-01a2-1000-9e5c-2c8a05c89829",
+    "componentName": "10 - Publish one JSON to space-kp",
+    "flowFileUuid": "4868aef1-83c5-4e3a-be8f-c20412d81cc9",
+    "fileSize": "67 bytes",
+    "transitUri": "PLAINTEXT://kafka:19092/space-kp",
+    "details": "Sent 1 messages"
+  }
+]

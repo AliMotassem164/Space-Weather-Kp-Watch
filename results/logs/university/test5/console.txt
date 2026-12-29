@@ -1,0 +1,23 @@
+Started input | id=54f97f4f-3067-4e22-b2b0-6d07e17f300f run=39face12-b961-4bbf-b10a-cfe5c4bb8b6c
+Parsed Kafka readings | batch 1 | UTC
++---------+------+----------+-------------------+--------+------------+
+|partition|offset|source_key|event_time         |kp_index|estimated_kp|
++---------+------+----------+-------------------+--------+------------+
+|0        |276   |kp-v2     |2024-05-11 00:01:00|4       |4.0         |
+|0        |277   |kp-v2     |2024-05-11 00:02:00|4       |4.33        |
+|0        |278   |kp-v2     |2024-05-11 00:03:00|5       |5.0         |
+|0        |279   |kp-v2     |2024-05-11 00:05:00|5       |5.33        |
+|0        |281   |kp-v2     |2024-05-13 00:01:00|4       |4.0         |
+|0        |282   |kp-v2     |2024-05-13 00:02:00|6       |6.33        |
++---------+------+----------+-------------------+--------+------------+
+Committed query input | id=54f97f4f-3067-4e22-b2b0-6d07e17f300f run=39face12-b961-4bbf-b10a-cfe5c4bb8b6c
+Started windows_5-minutes_5-minutes_10-minutes | id=d89fb592-cfd4-4ecc-9719-e18d41b9ed25 run=93a25d89-1acf-4705-aff2-3a9f6ffa9135
++---------+-------+--------+--------+----------------+
+|start_utc|end_utc|kp_index|readings|avg_estimated_kp|
++---------+-------+--------+--------+----------------+
++---------+-------+--------+--------+----------------+
+Committed query windows_5-minutes_5-minutes_10-minutes | id=d89fb592-cfd4-4ecc-9719-e18d41b9ed25 run=93a25d89-1acf-4705-aff2-3a9f6ffa9135
+Started input | id=54f97f4f-3067-4e22-b2b0-6d07e17f300f run=92d3d286-82ea-4fad-91fa-7cb4ba552989
+Committed query input | id=54f97f4f-3067-4e22-b2b0-6d07e17f300f run=92d3d286-82ea-4fad-91fa-7cb4ba552989
+Started windows_5-minutes_5-minutes_10-minutes | id=d89fb592-cfd4-4ecc-9719-e18d41b9ed25 run=80288cb1-1014-4e01-9777-d84abd343459
+Committed query windows_5-minutes_5-minutes_10-minutes | id=d89fb592-cfd4-4ecc-9719-e18d41b9ed25 run=80288cb1-1014-4e01-9777-d84abd343459

@@ -1,0 +1,82 @@
+[
+  {
+    "eventId": 674975,
+    "eventTime": "12/22/2026 16:15:34.001 UTC",
+    "eventType": "RECEIVE",
+    "componentName": "01 - NOAA live every minute",
+    "flowFileUuid": "a2c01539-ef76-4e36-b41d-756c1857b385",
+    "fileSize": "27.27 KB",
+    "transitUri": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+    "details": null,
+    "childUuids": [],
+    "attributes": {
+      "filename": "a2c01539-ef76-4e36-b41d-756c1857b385",
+      "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+      "invokehttp.status.code": "200"
+    }
+  },
+  {
+    "eventId": 673181,
+    "eventTime": "12/22/2026 16:14:33.921 UTC",
+    "eventType": "RECEIVE",
+    "componentName": "01 - NOAA live every minute",
+    "flowFileUuid": "18846cbb-c875-408d-875a-e292944215c4",
+    "fileSize": "27.27 KB",
+    "transitUri": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+    "details": null,
+    "childUuids": [],
+    "attributes": {
+      "filename": "18846cbb-c875-408d-875a-e292944215c4",
+      "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+      "invokehttp.status.code": "200"
+    }
+  },
+  {
+    "eventId": 671378,
+    "eventTime": "12/22/2026 16:13:33.684 UTC",
+    "eventType": "RECEIVE",
+    "componentName": "01 - NOAA live every minute",
+    "flowFileUuid": "f31cabd1-dc38-40c7-9260-7e2a247bde46",
+    "fileSize": "27.27 KB",
+    "transitUri": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+    "details": null,
+    "childUuids": [],
+    "attributes": {
+      "filename": "f31cabd1-dc38-40c7-9260-7e2a247bde46",
+      "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+      "invokehttp.status.code": "200"
+    }
+  },
+  {
+    "eventId": 669584,
+    "eventTime": "12/22/2026 16:11:13.170 UTC",
+    "eventType": "RECEIVE",
+    "componentName": "01 - NOAA live every minute",
+    "flowFileUuid": "02ba6b46-37d7-4350-a3b3-5e4241978f7e",
+    "fileSize": "27.27 KB",
+    "transitUri": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+    "details": null,
+    "childUuids": [],
+    "attributes": {
+      "filename": "02ba6b46-37d7-4350-a3b3-5e4241978f7e",
+      "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+      "invokehttp.status.code": "200"
+    }
+  },
+  {
+    "eventId": 667779,
+    "eventTime": "12/22/2026 16:10:12.987 UTC",
+    "eventType": "RECEIVE",
+    "componentName": "01 - NOAA live every minute",
+    "flowFileUuid": "e7b71cab-d054-4de6-9d49-0d2d0d874e12",
+    "fileSize": "27.35 KB",
+    "transitUri": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+    "details": null,
+    "childUuids": [],
+    "attributes": {
+      "filename": "e7b71cab-d054-4de6-9d49-0d2d0d874e12",
+      "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+      "invokehttp.status.code": "200"
+    }
+  }
+]

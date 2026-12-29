@@ -1,0 +1,20 @@
+{
+  "eventId": 665982,
+  "eventTime": "12/22/2026 16:03:27.472 UTC",
+  "eventType": "SEND",
+  "componentName": "10 - Publish one JSON to space-kp",
+  "flowFileUuid": "0c63e118-7cd0-4c15-a760-4986e1de9247",
+  "fileSize": "68 bytes",
+  "transitUri": "PLAINTEXT://kafka:19092/space-kp",
+  "details": "Sent 1 messages",
+  "childUuids": [],
+  "attributes": {
+    "estimated_kp": "4.33",
+    "filename": "noaa_planetary_k_index_1m_latest.json",
+    "fragment.count": "1",
+    "fragment.identifier": "44e72e7b-9283-47cc-a367-93ff1f79bf2c",
+    "kp_index": "4",
+    "segment.original.filename": "noaa_planetary_k_index_1m_latest.json",
+    "time_tag": "2024-05-17T00:00:00Z"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "group": "Space Weather Kp Watch - Phase 3",
+  "processorCount": 18,
+  "connectionCount": 22,
+  "services": [
+    "Kp Dedup Cache Server",
+    "Kp Dedup Cache Client"
+  ],
+  "multipleDestinations": [
+    [
+      "09 - Build standard three-field JSON",
+      "failure",
+      [
+        "Inspect - Processing failures (stopped)",
+        "Inspect - Kafka failures (stopped)"
+      ]
+    ]
+  ],
+  "observations": 358,
+  "matchedUnique": 358,
+  "latest": [
+    {
+      "logged": "2026-12-22 12:00:51,752",
+      "time_tag": "2026-12-22T11:58:00Z",
+      "kp_index": "1",
+      "estimated_kp": "0.67",
+      "fragment.count": "358",
+      "invokehttp.status.code": "200",
+      "invokehttp.request.url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Offset:276	kp-v2	{"time_tag":"2024-05-11T00:01:00Z","kp_index":4,"estimated_kp":4.0}
+Offset:277	kp-v2	{"time_tag":"2024-05-11T00:02:00Z","kp_index":4,"estimated_kp":4.33}
+Offset:278	kp-v2	{"time_tag":"2024-05-11T00:03:00Z","kp_index":5,"estimated_kp":5.0}
+Offset:279	kp-v2	{"time_tag":"2024-05-11T00:05:00Z","kp_index":5,"estimated_kp":5.33}

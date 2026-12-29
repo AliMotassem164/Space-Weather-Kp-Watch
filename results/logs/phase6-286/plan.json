@@ -1,0 +1,26 @@
+{
+  "start": 286,
+  "productionHash": "bfeca1a24a4966c9274770e03ae0ed770a3fa2f84b62754d63cec85a74aa1f29",
+  "expected": [
+    {
+      "time_tag": "2024-05-18T00:01:00Z",
+      "kp_index": 4,
+      "estimated_kp": 4.0
+    },
+    {
+      "time_tag": "2024-05-18T00:02:00Z",
+      "kp_index": 4,
+      "estimated_kp": 4.33
+    },
+    {
+      "time_tag": "2024-05-18T00:03:00Z",
+      "kp_index": 5,
+      "estimated_kp": 5.0
+    },
+    {
+      "time_tag": "2024-05-18T00:05:00Z",
+      "kp_index": 5,
+      "estimated_kp": 5.33
+    }
+  ]
+}

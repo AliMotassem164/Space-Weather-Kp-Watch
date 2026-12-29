@@ -1,0 +1,47 @@
+{
+  "time": "2026-12-22T16:15:47.662798+00:00",
+  "sameContainers": true,
+  "kafkaStarted": "2026-12-22T11:50:33.9602492Z",
+  "nifiStarted": "2026-12-22T16:13:00.052006473Z",
+  "flowId": "8592723a-01a2-1000-4314-ec76557e740f",
+  "threshold": "${kp_index:toNumber():ge(4)}",
+  "fixtureOffset": 284,
+  "queries": [
+    {
+      "name": "input",
+      "queryId": "54f97f4f-3067-4e22-b2b0-6d07e17f300f",
+      "runId": "1392040d-51e7-41f8-9e10-a11a0c9ce98a",
+      "inputRows": 1,
+      "previous": {
+        "id": "54f97f4f-3067-4e22-b2b0-6d07e17f300f",
+        "batch": 1,
+        "end": 284
+      },
+      "current": {
+        "id": "54f97f4f-3067-4e22-b2b0-6d07e17f300f",
+        "batch": 2,
+        "end": 286
+      },
+      "late": 0,
+      "watermark": null
+    },
+    {
+      "name": "windows_5-minutes_5-minutes_10-minutes",
+      "queryId": "d89fb592-cfd4-4ecc-9719-e18d41b9ed25",
+      "runId": "a92be1b9-93de-4e2f-b4bc-2b7cde16c0f3",
+      "inputRows": 1,
+      "previous": {
+        "id": "d89fb592-cfd4-4ecc-9719-e18d41b9ed25",
+        "batch": 2,
+        "end": 284
+      },
+      "current": {
+        "id": "d89fb592-cfd4-4ecc-9719-e18d41b9ed25",
+        "batch": 3,
+        "end": 286
+      },
+      "late": 1,
+      "watermark": "2026-12-22T11:53:00.000Z"
+    }
+  ]
+}

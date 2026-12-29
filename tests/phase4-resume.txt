@@ -1,0 +1,2 @@
+﻿{"time_tag":"2026-01-01T10:04:00Z","kp_index":4,"estimated_kp":4.33}
+{"time_tag":"2026-01-01T09:40:00Z","kp_index":9,"estimated_kp":9.0}
