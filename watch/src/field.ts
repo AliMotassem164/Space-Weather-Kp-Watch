@@ -110,10 +110,12 @@ export function magnetic(planet: T.Group) {
     w: number,
     dt: number,
     low: boolean,
+    original: boolean,
+    windOpacity: number,
   ) => {
     phase += dt * (0.07 + k * 0.105);
     loops.visible = show;
-    lines.forEach(({ curve, line, side, i }, j) => {
+    if (show) lines.forEach(({ curve, line, side, i }, j) => {
       line.material.opacity =
         0.24 + k * 0.45 + 0.11 * Math.sin(t * 1.7 + i * 0.64);
       line.scale.x = side < 0 ? 1.05 - k * 0.18 : 1 + k * 0.22;
@@ -125,8 +127,10 @@ export function magnetic(planet: T.Group) {
         point.z,
       );
     });
-    dots.geometry.attributes.position.needsUpdate = true;
+    if (show) dots.geometry.attributes.position.needsUpdate = true;
     curtains.forEach((m) => {
+      m.visible = original;
+      if (!original) return;
       m.material.uniforms.t.value = t;
       m.material.uniforms.k.value = k;
     });
@@ -134,7 +138,7 @@ export function magnetic(planet: T.Group) {
     wind.scale.copy(planet.scale);
     const n = Math.floor(count * (0.35 + 0.65 * k) * (low ? 0.55 : 1));
     streaks.geometry.setDrawRange(0, n * 2);
-    streaks.material.opacity = 0.53 + k * 0.42;
+    streaks.material.opacity = (0.53 + k * 0.42) * windOpacity;
     for (let j = 0; j < n; j++) {
       const [a, b, z, c] = seeds[j];
       for (let end = 0; end < 2; end++) {

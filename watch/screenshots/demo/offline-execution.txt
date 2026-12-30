@@ -1,0 +1,143 @@
+{"utc": "2026-12-30T20:00:17.401431+00:00", "action": "offline input", "dataset": "data/fallback/sample_kp_data.json", "topic": "kp2-test-stability-20261230200017", "rows": [{"time_tag": "2024-05-20T00:00:00", "kp_index": 3, "estimated_kp": 3.33}, {"time_tag": "2024-05-20T00:01:00", "kp_index": 4, "estimated_kp": 4.0}, {"time_tag": "2024-05-20T00:02:00", "kp_index": 4, "estimated_kp": 4.33}, {"time_tag": "2024-05-20T00:03:00", "kp_index": 5, "estimated_kp": 5.0}, {"time_tag": "2024-05-20T00:04:00", "kp_index": 2, "estimated_kp": 2.33}, {"time_tag": "2024-05-20T00:05:00", "kp_index": 5, "estimated_kp": 5.33}], "control": [{"time_tag": "2024-05-20T00:00:00", "kp_index": 3, "estimated_kp": 3.33}, {"time_tag": "2024-05-20T00:01:00", "kp_index": 4, "estimated_kp": 4.0}, {"time_tag": "2024-05-20T00:02:00", "kp_index": 4, "estimated_kp": 4.33}, {"time_tag": "2024-05-20T00:03:00", "kp_index": 5, "estimated_kp": 5.0}, {"time_tag": "2024-05-20T00:04:00", "kp_index": 2, "estimated_kp": 2.33}, {"time_tag": "2024-05-20T00:05:00", "kp_index": 5, "estimated_kp": 5.33}, {"time_tag": "2024-05-20T00:06:00", "kp_index": 10, "estimated_kp": 5.0}], "production": {"production_bounds": [301, 470], "checkpoint_files": 88, "checkpoint_digest": "d9f221b52f91446778fd56a40eab5ed7519c803c01bf9f6630e7263b21216957"}}
+{"utc": "2026-12-30T20:00:19.445261+00:00", "action": "isolated NiFi flow imported", "group": "c88a0474-01a2-1000-f445-5b3cc501d90b", "processors": 18, "publisher": "kp2-test-stability-20261230200017"}
+{"utc": "2026-12-30T20:00:22.873227+00:00", "action": "created empty Kafka test topic", "topic": "kp2-test-stability-20261230200017"}
+{"utc": "2026-12-30T20:00:28.992767+00:00", "action": "GetFile sample", "count": 6}
+{"utc": "2026-12-30T20:00:44.883836+00:00", "action": "NiFi sample", "received": {"09 - Build standard three-field JSON": 4, "08 - Active Kp >= 4": 6, "06 - Normalize timestamp to UTC": 6, "GenerateFlowFile": 0, "03 - One FlowFile per observation": 1, "Count - Quiet Kp < 4": 2, "Inspect - Processing failures (stopped)": 0, "05 - Validate required fields and ranges": 6, "EvaluateJsonPath": 0, "07 - Deduplicate by time_tag": 6, "Inspect - Kafka failures (stopped)": 0, "02 - NOAA fallback (manual)": 0, "01 - NOAA live every minute": 0, "Count - Kafka published": 4, "10 - Publish one JSON to kp2-test-stability-20261230200017": 4, "Count - Invalid field values": 0, "Count - Duplicate observations": 0, "04 - Extract three Kp fields": 6}}
+{"utc": "2026-12-30T20:00:46.122617+00:00", "action": "GetFile replay", "count": 7}
+{"utc": "2026-12-30T20:00:47.486052+00:00", "action": "NiFi replay", "received": {"09 - Build standard three-field JSON": 4, "08 - Active Kp >= 4": 6, "06 - Normalize timestamp to UTC": 12, "GenerateFlowFile": 0, "03 - One FlowFile per observation": 2, "Count - Quiet Kp < 4": 2, "Inspect - Processing failures (stopped)": 0, "05 - Validate required fields and ranges": 13, "EvaluateJsonPath": 0, "07 - Deduplicate by time_tag": 12, "Inspect - Kafka failures (stopped)": 0, "02 - NOAA fallback (manual)": 0, "01 - NOAA live every minute": 0, "Count - Kafka published": 4, "10 - Publish one JSON to kp2-test-stability-20261230200017": 4, "Count - Invalid field values": 1, "Count - Duplicate observations": 6, "04 - Extract three Kp fields": 13}}
+{"utc": "2026-12-30T20:00:47.487065+00:00", "action": "verified routing", "received": 13, "valid": 12, "invalid": 1, "duplicates": 6, "unique": 6, "quiet": 2, "published": 4}
+{"utc": "2026-12-30T20:00:48.343888+00:00", "action": "Kafka read_committed", "bounds": [0, 6], "records": [{"offset": 0, "payload": {"time_tag": "2024-05-20T00:01:00Z", "kp_index": 4, "estimated_kp": 4.0}}, {"offset": 2, "payload": {"time_tag": "2024-05-20T00:02:00Z", "kp_index": 4, "estimated_kp": 4.33}}, {"offset": 3, "payload": {"time_tag": "2024-05-20T00:03:00Z", "kp_index": 5, "estimated_kp": 5.0}}, {"offset": 4, "payload": {"time_tag": "2024-05-20T00:05:00Z", "kp_index": 5, "estimated_kp": 5.33}}]}
+{"utc": "2026-12-30T20:00:55.299531+00:00", "action": "isolated NiFi stopped, starting Spark", "topic": "kp2-test-stability-20261230200017"}
+{"utc": "2026-12-30T20:01:52.394066+00:00", "action": "Spark finished", "production": {"production_bounds": [301, 470], "checkpoint_files": 88, "checkpoint_digest": "d9f221b52f91446778fd56a40eab5ed7519c803c01bf9f6630e7263b21216957"}}
+
+----- SPARK DRIVER LOG -----
+WARNING: Using incubator modules: jdk.incubator.vector
+26/12/30 20:01:08 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/30 20:01:17 INFO SparkContext: Running Spark version 4.3.0
+26/12/30 20:01:17 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/30 20:01:17 INFO SparkContext: Java version 21.0.13+9-LTS
+26/12/30 20:01:17 INFO ResourceUtils: ==============================================================
+26/12/30 20:01:17 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/30 20:01:17 INFO ResourceUtils: ==============================================================
+26/12/30 20:01:17 INFO SparkContext: Submitted application: Space Weather Kp Watch
+26/12/30 20:01:17 INFO SecurityManager: Changing view acls to: spark
+26/12/30 20:01:17 INFO SecurityManager: Changing modify acls to: spark
+26/12/30 20:01:17 INFO SecurityManager: Changing view acls groups to: spark
+26/12/30 20:01:17 INFO SecurityManager: Changing modify acls groups to: spark
+26/12/30 20:01:17 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/30 20:01:17 INFO Utils: Successfully started service 'sparkDriver' on port 35287.
+26/12/30 20:01:17 INFO SparkEnv: Registering MapOutputTracker
+26/12/30 20:01:17 INFO SparkEnv: Registering BlockManagerMaster
+26/12/30 20:01:17 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/30 20:01:17 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/30 20:01:18 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/30 20:01:18 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-ab5a7f01-7b3c-4bcb-8c8b-7526d4a6d7ed
+26/12/30 20:01:18 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/30 20:01:18 INFO SparkContext: Added JAR file:///deps/at.yawk.lz4_lz4-java-1.11.0.jar at spark://218183659b0c:35287/jars/at.yawk.lz4_lz4-java-1.11.0.jar with timestamp 1798660877074
+26/12/30 20:01:18 INFO SparkContext: Added JAR file:///deps/com.google.code.findbugs_jsr305-3.0.0.jar at spark://218183659b0c:35287/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1798660877074
+26/12/30 20:01:18 INFO SparkContext: Added JAR file:///deps/org.apache.commons_commons-pool2-2.13.1.jar at spark://218183659b0c:35287/jars/org.apache.commons_commons-pool2-2.13.1.jar with timestamp 1798660877074
+26/12/30 20:01:18 INFO SparkContext: Added JAR file:///deps/org.apache.hadoop_hadoop-client-api-3.5.0.jar at spark://218183659b0c:35287/jars/org.apache.hadoop_hadoop-client-api-3.5.0.jar with timestamp 1798660877074
+26/12/30 20:01:18 INFO SparkContext: Added JAR file:///deps/org.apache.hadoop_hadoop-client-runtime-3.5.0.jar at spark://218183659b0c:35287/jars/org.apache.hadoop_hadoop-client-runtime-3.5.0.jar with timestamp 1798660877074
+26/12/30 20:01:18 INFO SparkContext: Added JAR file:///deps/org.apache.kafka_kafka-clients-3.9.2.jar at spark://218183659b0c:35287/jars/org.apache.kafka_kafka-clients-3.9.2.jar with timestamp 1798660877074
+26/12/30 20:01:18 INFO SparkContext: Added JAR file:///deps/org.apache.spark_spark-sql-kafka-0-10_2.13-4.3.0.jar at spark://218183659b0c:35287/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.3.0.jar with timestamp 1798660877074
+26/12/30 20:01:18 INFO SparkContext: Added JAR file:///deps/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.3.0.jar at spark://218183659b0c:35287/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.3.0.jar with timestamp 1798660877074
+26/12/30 20:01:18 INFO SparkContext: Added JAR file:///deps/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar at spark://218183659b0c:35287/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar with timestamp 1798660877074
+26/12/30 20:01:18 INFO SparkContext: Added JAR file:///deps/org.slf4j_slf4j-api-2.0.17.jar at spark://218183659b0c:35287/jars/org.slf4j_slf4j-api-2.0.17.jar with timestamp 1798660877074
+26/12/30 20:01:18 INFO SparkContext: Added JAR file:///deps/org.xerial.snappy_snappy-java-1.1.10.8.jar at spark://218183659b0c:35287/jars/org.xerial.snappy_snappy-java-1.1.10.8.jar with timestamp 1798660877074
+26/12/30 20:01:18 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/30 20:01:18 INFO ResourceProfile: Limiting resource is cpu
+26/12/30 20:01:18 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/30 20:01:18 INFO SecurityManager: Changing view acls to: spark
+26/12/30 20:01:18 INFO SecurityManager: Changing modify acls to: spark
+26/12/30 20:01:18 INFO SecurityManager: Changing view acls groups to: spark
+26/12/30 20:01:18 INFO SecurityManager: Changing modify acls groups to: spark
+26/12/30 20:01:18 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/30 20:01:18 INFO StreamingShuffleManager: Using StreamingShuffleManager
+26/12/30 20:01:19 INFO Executor: Starting executor ID driver on host 218183659b0c
+26/12/30 20:01:19 INFO Executor: Running Spark version 4.3.0
+26/12/30 20:01:19 INFO Executor: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/30 20:01:19 INFO Executor: Java version 21.0.13+9-LTS
+26/12/30 20:01:19 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/30 20:01:19 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@4b1b6734 for default.
+26/12/30 20:01:19 INFO Executor: Fetching spark://218183659b0c:35287/jars/org.apache.commons_commons-pool2-2.13.1.jar with timestamp 1798660877074
+26/12/30 20:01:19 INFO TransportClientFactory: Successfully created connection to 218183659b0c/172.18.0.4:35287 after 70 ms (0 ms spent in bootstraps)
+26/12/30 20:01:19 INFO Utils: Fetching spark://218183659b0c:35287/jars/org.apache.commons_commons-pool2-2.13.1.jar to /tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/fetchFileTemp989352638680624666.tmp
+26/12/30 20:01:19 INFO Executor: Adding file:/tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/org.apache.commons_commons-pool2-2.13.1.jar to class loader default
+26/12/30 20:01:19 INFO Executor: Fetching spark://218183659b0c:35287/jars/org.apache.kafka_kafka-clients-3.9.2.jar with timestamp 1798660877074
+26/12/30 20:01:19 INFO Utils: Fetching spark://218183659b0c:35287/jars/org.apache.kafka_kafka-clients-3.9.2.jar to /tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/fetchFileTemp13680999350224972351.tmp
+26/12/30 20:01:19 INFO Executor: Adding file:/tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/org.apache.kafka_kafka-clients-3.9.2.jar to class loader default
+26/12/30 20:01:19 INFO Executor: Fetching spark://218183659b0c:35287/jars/org.apache.hadoop_hadoop-client-runtime-3.5.0.jar with timestamp 1798660877074
+26/12/30 20:01:19 INFO Utils: Fetching spark://218183659b0c:35287/jars/org.apache.hadoop_hadoop-client-runtime-3.5.0.jar to /tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/fetchFileTemp3167122839132424155.tmp
+26/12/30 20:01:20 INFO Executor: Adding file:/tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/org.apache.hadoop_hadoop-client-runtime-3.5.0.jar to class loader default
+26/12/30 20:01:20 INFO Executor: Fetching spark://218183659b0c:35287/jars/org.xerial.snappy_snappy-java-1.1.10.8.jar with timestamp 1798660877074
+26/12/30 20:01:20 INFO Utils: Fetching spark://218183659b0c:35287/jars/org.xerial.snappy_snappy-java-1.1.10.8.jar to /tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/fetchFileTemp2936314340399264253.tmp
+26/12/30 20:01:20 INFO Executor: Adding file:/tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/org.xerial.snappy_snappy-java-1.1.10.8.jar to class loader default
+26/12/30 20:01:20 INFO Executor: Fetching spark://218183659b0c:35287/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar with timestamp 1798660877074
+26/12/30 20:01:20 INFO Utils: Fetching spark://218183659b0c:35287/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar to /tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/fetchFileTemp18444875119240778753.tmp
+26/12/30 20:01:20 INFO Executor: Adding file:/tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar to class loader default
+26/12/30 20:01:20 INFO Executor: Fetching spark://218183659b0c:35287/jars/org.slf4j_slf4j-api-2.0.17.jar with timestamp 1798660877074
+26/12/30 20:01:20 INFO Utils: Fetching spark://218183659b0c:35287/jars/org.slf4j_slf4j-api-2.0.17.jar to /tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/fetchFileTemp15064319826277774989.tmp
+26/12/30 20:01:20 INFO Executor: Adding file:/tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/org.slf4j_slf4j-api-2.0.17.jar to class loader default
+26/12/30 20:01:20 INFO Executor: Fetching spark://218183659b0c:35287/jars/org.apache.hadoop_hadoop-client-api-3.5.0.jar with timestamp 1798660877074
+26/12/30 20:01:20 INFO Utils: Fetching spark://218183659b0c:35287/jars/org.apache.hadoop_hadoop-client-api-3.5.0.jar to /tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/fetchFileTemp12534769481911231521.tmp
+26/12/30 20:01:21 INFO Executor: Adding file:/tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/org.apache.hadoop_hadoop-client-api-3.5.0.jar to class loader default
+26/12/30 20:01:21 INFO Executor: Fetching spark://218183659b0c:35287/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.3.0.jar with timestamp 1798660877074
+26/12/30 20:01:21 INFO Utils: Fetching spark://218183659b0c:35287/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.3.0.jar to /tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/fetchFileTemp2354667478959430704.tmp
+26/12/30 20:01:21 INFO Executor: Adding file:/tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.3.0.jar to class loader default
+26/12/30 20:01:21 INFO Executor: Fetching spark://218183659b0c:35287/jars/at.yawk.lz4_lz4-java-1.11.0.jar with timestamp 1798660877074
+26/12/30 20:01:21 INFO Utils: Fetching spark://218183659b0c:35287/jars/at.yawk.lz4_lz4-java-1.11.0.jar to /tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/fetchFileTemp14203601969334904295.tmp
+26/12/30 20:01:21 INFO Executor: Adding file:/tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/at.yawk.lz4_lz4-java-1.11.0.jar to class loader default
+26/12/30 20:01:21 INFO Executor: Fetching spark://218183659b0c:35287/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1798660877074
+26/12/30 20:01:21 INFO Utils: Fetching spark://218183659b0c:35287/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/fetchFileTemp8845692474635451564.tmp
+26/12/30 20:01:21 INFO Executor: Adding file:/tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/com.google.code.findbugs_jsr305-3.0.0.jar to class loader default
+26/12/30 20:01:21 INFO Executor: Fetching spark://218183659b0c:35287/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.3.0.jar with timestamp 1798660877074
+26/12/30 20:01:21 INFO Utils: Fetching spark://218183659b0c:35287/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.3.0.jar to /tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/fetchFileTemp16266922079248439405.tmp
+26/12/30 20:01:21 INFO Executor: Adding file:/tmp/spark-9ef0666d-1ed8-4d7a-87c5-8282851303c5/userFiles-8340dcf6-e124-4da7-8807-6a7c78b2a643/org.apache.spark_spark-sql-kafka-0-10_2.13-4.3.0.jar to class loader default
+26/12/30 20:01:21 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33245.
+26/12/30 20:01:21 INFO NettyBlockTransferService: Server created on 218183659b0c:33245
+26/12/30 20:01:21 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/30 20:01:21 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 218183659b0c, 33245, None)
+26/12/30 20:01:21 INFO BlockManagerMasterEndpoint: Registering block manager 218183659b0c:33245 with 434.4 MiB RAM, BlockManagerId(driver, 218183659b0c, 33245, None)
+26/12/30 20:01:21 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 218183659b0c, 33245, None)
+26/12/30 20:01:21 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 218183659b0c, 33245, None)
+Spark 4.3.0 | kafka:19092 | kp2-test-stability-20261230200017 | UTC | window=5 minutes, slide=5 minutes, watermark=10 minutes
+Started input | id=e157aba5-ba54-4776-8a97-c3a9d8929112 run=c830be4e-6313-4701-a891-9149632f68a1
+
+Parsed Kafka readings | batch 0 | UTC
++---------+------+----------+-------------------+--------+------------+
+|partition|offset|source_key|event_time         |kp_index|estimated_kp|
++---------+------+----------+-------------------+--------+------------+
+|0        |0     |kp-v2     |2024-05-20 00:01:00|4       |4.0         |
+|0        |2     |kp-v2     |2024-05-20 00:02:00|4       |4.33        |
+|0        |3     |kp-v2     |2024-05-20 00:03:00|5       |5.0         |
+|0        |4     |kp-v2     |2024-05-20 00:05:00|5       |5.33        |
++---------+------+----------+-------------------+--------+------------+
+
+Committed query input | id=e157aba5-ba54-4776-8a97-c3a9d8929112 run=c830be4e-6313-4701-a891-9149632f68a1
+PROGRESS {"id": "e157aba5-ba54-4776-8a97-c3a9d8929112", "runId": "c830be4e-6313-4701-a891-9149632f68a1", "name": "kp2-test-stability-20261230200017_input", "timestamp": "2026-12-30T20:01:30.544Z", "batchId": 0, "batchDuration": 9921, "numInputRows": 4, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 0.4, "durationMs": {"addBatch": 4934, "commitOffsets": 355, "getBatch": 61, "latestOffset": 3115, "queryPlanning": 1000, "triggerExecution": 9915, "walCommit": 425}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[kp2-test-stability-20261230200017]]", "startOffset": null, "endOffset": {"kp2-test-stability-20261230200017": {"0": 6}}, "latestOffset": {"kp2-test-stability-20261230200017": {"0": 6}}, "numInputRows": 4, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 0.4, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "ForeachBatchSink", "numOutputRows": -1}}
+Window updates | UTC | end exclusive
+Started windows_5-minutes_5-minutes_10-minutes | id=69e31cc6-a81a-4949-a679-16ecf1f6d505 run=8c034f0e-9cc7-4aa1-8c4a-3c3e89ccd646
+26/12/30 20:01:41 WARN MicroBatchExecution: Disabling AQE since AQE is not supported in stateful workloads.
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++-------------------+-------------------+--------+--------+----------------+
+|start_utc          |end_utc            |kp_index|readings|avg_estimated_kp|
++-------------------+-------------------+--------+--------+----------------+
+|2024-05-20 00:00:00|2024-05-20 00:05:00|5       |1       |5.0             |
+|2024-05-20 00:00:00|2024-05-20 00:05:00|4       |2       |4.165           |
+|2024-05-20 00:05:00|2024-05-20 00:10:00|5       |1       |5.33            |
++-------------------+-------------------+--------+--------+----------------+
+
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++---------+-------+--------+--------+----------------+
+|start_utc|end_utc|kp_index|readings|avg_estimated_kp|
++---------+-------+--------+--------+----------------+
++---------+-------+--------+--------+----------------+
+
+Committed query windows_5-minutes_5-minutes_10-minutes | id=69e31cc6-a81a-4949-a679-16ecf1f6d505 run=8c034f0e-9cc7-4aa1-8c4a-3c3e89ccd646
+PROGRESS {"id": "69e31cc6-a81a-4949-a679-16ecf1f6d505", "runId": "8c034f0e-9cc7-4aa1-8c4a-3c3e89ccd646", "name": "kp2-test-stability-20261230200017_windows_5-minutes_5-minutes_10-minutes", "timestamp": "2026-12-30T20:01:41.339Z", "batchId": 0, "batchDuration": 8862, "numInputRows": 4, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 0.5, "durationMs": {"addBatch": 3629, "commitOffsets": 380, "getBatch": 74, "latestOffset": 608, "queryPlanning": 3497, "triggerExecution": 8862, "walCommit": 668}, "eventTime": {"avg": "2024-05-20T00:02:45.000Z", "max": "2024-05-20T00:05:00.000Z", "min": "2024-05-20T00:01:00.000Z", "watermark": "1970-01-01T00:00:00.000Z"}, "stateOperators": [{"operatorName": "stateStoreSave", "numRowsTotal": 3, "numRowsUpdated": 3, "allUpdatesTimeMs": 459, "numRowsRemoved": 0, "allRemovalsTimeMs": 14, "commitTimeMs": 576, "memoryUsedBytes": 1408, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 2, "numStateStoreInstances": 2, "customMetrics": {"SnapshotLastUploaded.partition_0_default": -1, "SnapshotLastUploaded.partition_1_default": -1, "forceSnapshotCount": 0, "loadedMapCacheHitCount": 0, "loadedMapCacheMissCount": 0, "numSnapshotsAutoRepaired": 0, "stateOnCurrentVersionSizeBytes": 1120}}], "sources": [{"description": "KafkaV2[Subscribe[kp2-test-stability-20261230200017]]", "startOffset": null, "endOffset": {"kp2-test-stability-20261230200017": {"0": 6}}, "latestOffset": {"kp2-test-stability-20261230200017": {"0": 6}}, "numInputRows": 4, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 0.5, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@5ad2e781", "numOutputRows": 3}}
+PROGRESS {"id": "69e31cc6-a81a-4949-a679-16ecf1f6d505", "runId": "8c034f0e-9cc7-4aa1-8c4a-3c3e89ccd646", "name": "kp2-test-stability-20261230200017_windows_5-minutes_5-minutes_10-minutes", "timestamp": "2026-12-30T20:01:50.214Z", "batchId": 1, "batchDuration": 1539, "numInputRows": 0, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 0.0, "durationMs": {"addBatch": 906, "commitOffsets": 287, "getBatch": 0, "latestOffset": 1, "queryPlanning": 64, "triggerExecution": 1539, "walCommit": 274}, "eventTime": {"watermark": "2024-05-19T23:55:00.000Z"}, "stateOperators": [{"operatorName": "stateStoreSave", "numRowsTotal": 3, "numRowsUpdated": 0, "allUpdatesTimeMs": 97, "numRowsRemoved": 0, "allRemovalsTimeMs": 34, "commitTimeMs": 612, "memoryUsedBytes": 1912, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 2, "numStateStoreInstances": 2, "customMetrics": {"SnapshotLastUploaded.partition_0_default": -1, "SnapshotLastUploaded.partition_1_default": -1, "forceSnapshotCount": 0, "loadedMapCacheHitCount": 4, "loadedMapCacheMissCount": 0, "numSnapshotsAutoRepaired": 0, "stateOnCurrentVersionSizeBytes": 1032}}], "sources": [{"description": "KafkaV2[Subscribe[kp2-test-stability-20261230200017]]", "startOffset": {"kp2-test-stability-20261230200017": {"0": 6}}, "endOffset": {"kp2-test-stability-20261230200017": {"0": 6}}, "latestOffset": {"kp2-test-stability-20261230200017": {"0": 6}}, "numInputRows": 0, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 0.0, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@5ad2e781", "numOutputRows": 0}}

@@ -1,5 +1,8 @@
 import * as T from "three";
 import type { View } from "./Space";
+import { createAurora } from "./aurora";
+import { createSolar } from "./solar";
+import { createMagnetosphere } from "./magnetosphere";
 import { magnetic } from "./field";
 
 export function scene(host: HTMLElement, get: () => View) {
@@ -131,6 +134,9 @@ export function scene(host: HTMLElement, get: () => View) {
     );
   }
   const field = magnetic(globe);
+  const aurora = createAurora(earth);
+  const solar = createSolar(star);
+  const magnetosphere = createMagnetosphere(world, star, globe, earth);
   let width = 12,
     last = performance.now(),
     angle = 0,
@@ -201,12 +207,17 @@ export function scene(host: HTMLElement, get: () => View) {
         0.92 + (0.09 + power.value * 0.1) * Math.sin(i * 4 + time.value * 0.68);
       m.material.opacity = 0.65 + 0.3 * Math.sin(i + time.value);
     });
-    field(time.value, power.value, v.fields, width / scale, dt, v.low);
+    const activity = solar(v, dt, globe.position.distanceTo(star.position) / star.scale.x, dpr);
+    const legacyLines = v.fields && (!v.enhanced || v.live);
+    field(time.value, power.value, legacyLines, width / scale, dt, v.low, !v.enhanced, activity.windOpacity);
+    magnetosphere.update(v, dt, activity);
+    aurora(v.enhanced, power.value, dt, v.low, v.live);
     renderer.render(world, cam);
   });
   return () => {
     resize.disconnect();
     renderer.setAnimationLoop(null);
+    magnetosphere.dispose();
     world.traverse((o) => {
       if (o instanceof T.Mesh || o instanceof T.Line || o instanceof T.Points) {
         o.geometry.dispose();

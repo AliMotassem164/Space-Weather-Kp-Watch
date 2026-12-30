@@ -1,7 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { scene } from "./scene";
+import type { SolarState } from "./SolarControls";
+import type { MagnetOptions } from "./MagnetControls";
 export type View = {
+  magnet: MagnetOptions;
+  solar: SolarState;
   live: boolean;
+  enhanced: boolean;
   kp: number;
   paused: boolean;
   speed: number;

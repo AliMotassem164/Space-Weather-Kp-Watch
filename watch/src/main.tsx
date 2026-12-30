@@ -17,6 +17,8 @@ import "./style.css";
 import "./watch.css";
 import Space from "./Space";
 import { Controls } from "./Controls";
+import { SolarControls, initialSolar } from "./SolarControls";
+import { MagnetControls, initialMagnet } from "./MagnetControls";
 import { Pipeline, SimulationDetail } from "./Pipeline";
 import { names, useFeed, useAdvance, ageAtSample } from "./live";
 const LiveDetail = lazy(() => import("./LiveDetail"));
@@ -25,13 +27,36 @@ import { bands, levels, empty, initial, start, toggle, tick } from "./engine";
 const Windows = lazy(() => import("./WindowView"));
 function Shell() {
   const [panel, show] = useState("");
+  const [solar, setSolar] = useState(initialSolar);
+  const [magnet, setMagnet] = useState(initialMagnet);
+  useEffect(() => {
+    try { localStorage.setItem("kp-watch.magnet", JSON.stringify(magnet)); }
+    catch { /* Keep the session preference when storage is unavailable. */ }
+  }, [magnet]);
+  useEffect(() => {
+    try {
+      localStorage.setItem("kp-watch.solar", JSON.stringify({
+        enabled: solar.enabled, intensity: solar.intensity,
+      }));
+    } catch { /* Keep the session preference if storage is unavailable. */ }
+  }, [solar.enabled, solar.intensity]);
   const [live, mode] = useState(false);
   const [s, update] = useState(empty),
     [c, set] = useState(initial);
+  const [enhanced, setEnhanced] = useState(() => {
+    try { return localStorage.getItem("kp-watch.experience") !== "original"; }
+    catch { return true; }
+  });
   const [low, quality] = useState(false),
-    [fields, lines] = useState(true),
+    [legacyFields, setLegacyFields] = useState(true),
     [zoom, scale] = useState(1),
     [home, center] = useState(0);
+  const useMagnet = enhanced && !live;
+  const fields = useMagnet ? magnet.lines : legacyFields;
+  function lines(visible: boolean) {
+    if (useMagnet) setMagnet(v => ({ ...v, lines: visible }));
+    else setLegacyFields(visible);
+  }
   const feed = useFeed(live),
     latest = feed.noaa?.data?.latest;
   const newestOffset=feed.kafka?.data?.messages[0]?.offset;
@@ -54,6 +79,7 @@ function Shell() {
       ? "Check services"
       : "Service status";
   function reset() {
+    setSolar((v) => ({ ...v, flare: 0, cme: 0, reset: v.reset + 1 }));
     update(empty());
     set(initial);
     scale(1);
@@ -122,6 +148,9 @@ function Shell() {
           <Space
             {...{
               live,
+              enhanced,
+              magnet,
+              solar,
               kp: live ? (latest?.kp_index ?? 0) : c.kp,
               paused: live ? !latest : s.status === "Paused",
               speed: live ? 1 : c.speed,
@@ -139,6 +168,7 @@ function Shell() {
             {[Plus, Minus, Scan, Layers].map((I, i) => (
               <button
                 key={i}
+                disabled={i === 3 && useMagnet && !magnet.enabled}
                 aria-pressed={i === 3 ? fields : undefined}
                 title={
                   ["Zoom in", "Zoom out", "Reset view", "Magnetic field"][i]
@@ -177,7 +207,12 @@ function Shell() {
               pause: () => update(toggle),
               reset,
             }}
-          />
+          >
+            {enhanced && (
+              <SolarControls value={solar} set={setSolar} paused={s.status === "Paused"} />
+            )}
+            {enhanced && <MagnetControls value={magnet} set={setMagnet} />}
+          </Controls>
         )}
         {live && (
           <section className="glass controls">
@@ -237,6 +272,28 @@ function Shell() {
           {panel === "Settings" && (
             <>
               <label>
+                Visual experience
+                <select
+                  value={enhanced ? "enhanced" : "original"}
+                  onChange={(e) => {
+                    setEnhanced(e.target.value === "enhanced");
+                    try { localStorage.setItem("kp-watch.experience", e.target.value); }
+                    catch { /* Storage may be blocked. Keep the session preference. */ }
+                  }}
+                >
+                  <option value="original">Original Experience</option>
+                  <option value="enhanced">Enhanced Experience</option>
+                </select>
+              </label>
+              <small>{enhanced ? "Dynamic aurora · Solar activity in Simulation" : "Original polar lighting"}</small>
+              {enhanced && (
+                <label>
+                  <input type="checkbox" checked={magnet.enabled}
+                    onChange={() => setMagnet(v => ({ ...v, enabled: !v.enabled }))} />{" "}
+                  Magnetosphere in Simulation
+                </label>
+              )}
+              <label>
                 <input
                   type="checkbox"
                   checked={low}
@@ -248,10 +305,12 @@ function Shell() {
                 <input
                   type="checkbox"
                   checked={fields}
+                  disabled={useMagnet && !magnet.enabled}
                   onChange={() => lines(!fields)}
                 />{" "}
                 Magnetic field lines
               </label>
+              {enhanced && <p>Kp indicates geomagnetic activity. The illustration uses it to vary the shape of the magnetosphere. It does not measure solar wind pressure.</p>}
               <p>
                 Solar wind, field compression and polar light are artistic
                 responses to Kp. The four demo bands are project categories,

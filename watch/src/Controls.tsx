@@ -1,6 +1,7 @@
 import { Play, Pause, RotateCcw, Plus, SlidersHorizontal } from "lucide-react";
 import { bands, presets, type Config, type Sim } from "./engine";
 export function Controls({
+  children,
   c,
   set,
   s,
@@ -8,6 +9,7 @@ export function Controls({
   pause,
   reset,
 }: {
+  children?: React.ReactNode;
   c: Config;
   set: (c: Config) => void;
   s: Sim;
@@ -148,6 +150,7 @@ export function Controls({
           ? "Generate pair"
           : "Generate observation"}
       </button>
+      {children}
     </section>
   );
 }
